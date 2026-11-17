@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="738pt" height="368pt" viewBox="0.00 0.00 738.00 368.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 4)">
+<title>Postfix evaluation 3</title>
+<g id="node1" class="node">
+<title>Postfix evaluation 3</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M65.00,10.00L65.00,300.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M135.00,10.00L135.00,300.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M65.00,300.00L135.00,300.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M65.00,235.00L135.00,235.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M65.00,170.00L135.00,170.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M65.00,105.00L135.00,105.00"/>
+<text xml:space="preserve" text-anchor="middle" x="100.00" y="274.54" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">1</text>
+<text xml:space="preserve" text-anchor="middle" x="100.00" y="209.54" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">6</text>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="285.00,90.00 285.00,155.00 655.00,155.00 655.00,90.00 285.00,90.00"/>
+<text xml:space="preserve" text-anchor="middle" x="470.00" y="203.00" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">Expression</text>
+<text xml:space="preserve" text-anchor="middle" x="100.00" y="343.00" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">Stack</text>
+</g>
+</g>
+</svg>
