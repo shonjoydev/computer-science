@@ -1,0 +1,315 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1140pt" height="477pt" viewBox="0.00 0.00 1139.50 477.00" xmlns:c2pa="http://c2pa.org/manifest">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(-16.00 61.00)">
+<title>img28_unrolled_insert_shift</title>
+<g class="node"><title>block</title>
+<polygon fill="none" stroke="#636e72" stroke-width="1.5" points="30,152 30,0 446,0 446,152 30,152"/>
+</g>
+<g class="node"><title>10</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="42,102 42,62 98,62 98,102 42,102"/>
+<text xml:space="preserve" text-anchor="middle" x="70" y="89.2" font-family="Times,serif" font-size="20.00" fill="#636e72">10</text>
+</g>
+<g class="node"><title>1</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="126,102 126,62 182,62 182,102 126,102"/>
+<text xml:space="preserve" text-anchor="middle" x="154" y="89.2" font-family="Times,serif" font-size="20.00" fill="#636e72">1</text>
+</g>
+<g class="node"><title>22</title>
+<polygon fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" points="210,102 210,62 266,62 266,102 210,102"/>
+<text xml:space="preserve" text-anchor="middle" x="238" y="89.2" font-family="Times,serif" font-size="20.00" fill="#636e72">22</text>
+</g>
+<g class="node"><title>30</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="294,102 294,62 350,62 350,102 294,102"/>
+<text xml:space="preserve" text-anchor="middle" x="322" y="89.2" font-family="Times,serif" font-size="20.00" fill="#636e72">30</text>
+</g>
+<g class="node"><title>6</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="378,102 378,62 434,62 434,102 378,102"/>
+<text xml:space="preserve" text-anchor="middle" x="406" y="89.2" font-family="Times,serif" font-size="20.00" fill="#636e72">6</text>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.4" d="M126.00,82.00L108.76,82.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.4" points="109.00,78.15 98.00,82.00 109.00,85.85 109.00,78.15"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.4" d="M210.00,82.00L192.76,82.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.4" points="193.00,78.15 182.00,82.00 193.00,85.85 193.00,78.15"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.4" d="M294.00,82.00L276.76,82.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.4" points="277.00,78.15 266.00,82.00 277.00,85.85 277.00,78.15"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.4" d="M378.00,82.00L360.76,82.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.4" points="361.00,78.15 350.00,82.00 361.00,85.85 361.00,78.15"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M70.00,105.00C76.72,108.50 82.32,120.50 110.32,126.00C138.32,131.50 195.44,138.00 238.00,138.00C280.56,138.00 337.68,131.67 365.68,126.00C393.68,120.33 399.28,107.67 396.55,109.15"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="398.19,112.65 406.00,104.00 394.50,105.89 398.19,112.65"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M74.00,34.00L57.30,52.09"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="54.63,49.31 50.00,60.00 60.29,54.53 54.63,49.31"/>
+</g>
+<g class="node"><title>blockHead</title>
+<text xml:space="preserve" text-anchor="start" x="76" y="26" font-family="Times,serif" font-size="20.00" fill="#636e72">blockHead</text>
+</g>
+<g class="node"><title>block</title>
+<polygon fill="none" stroke="#636e72" stroke-width="1.5" points="482,152 482,0 814,0 814,152 482,152"/>
+</g>
+<g class="node"><title>70</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="494,102 494,62 550,62 550,102 494,102"/>
+<text xml:space="preserve" text-anchor="middle" x="522" y="89.2" font-family="Times,serif" font-size="20.00" fill="#636e72">70</text>
+</g>
+<g class="node"><title>3</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="578,102 578,62 634,62 634,102 578,102"/>
+<text xml:space="preserve" text-anchor="middle" x="606" y="89.2" font-family="Times,serif" font-size="20.00" fill="#636e72">3</text>
+</g>
+<g class="node"><title>45</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="662,102 662,62 718,62 718,102 662,102"/>
+<text xml:space="preserve" text-anchor="middle" x="690" y="89.2" font-family="Times,serif" font-size="20.00" fill="#636e72">45</text>
+</g>
+<g class="node"><title>2</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="746,102 746,62 802,62 802,102 746,102"/>
+<text xml:space="preserve" text-anchor="middle" x="774" y="89.2" font-family="Times,serif" font-size="20.00" fill="#636e72">2</text>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.4" d="M578.00,82.00L560.76,82.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.4" points="561.00,78.15 550.00,82.00 561.00,85.85 561.00,78.15"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.4" d="M662.00,82.00L644.76,82.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.4" points="645.00,78.15 634.00,82.00 645.00,85.85 645.00,78.15"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.4" d="M746.00,82.00L728.76,82.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.4" points="729.00,78.15 718.00,82.00 729.00,85.85 729.00,78.15"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M522.00,105.00C527.04,108.50 531.24,120.50 552.24,126.00C573.24,131.50 616.08,138.00 648.00,138.00C679.92,138.00 722.76,131.67 743.76,126.00C764.76,120.33 768.96,107.67 765.30,110.33"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="767.37,113.58 774.00,104.00 762.84,107.36 767.37,113.58"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M526.00,34.00L509.30,52.09"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="506.63,49.31 502.00,60.00 512.29,54.53 506.63,49.31"/>
+</g>
+<g class="node"><title>blockHead</title>
+<text xml:space="preserve" text-anchor="start" x="528" y="26" font-family="Times,serif" font-size="20.00" fill="#636e72">blockHead</text>
+</g>
+<g class="node"><title>block</title>
+<polygon fill="none" stroke="#636e72" stroke-width="1.5" points="850,152 850,0 1098,0 1098,152 850,152"/>
+</g>
+<g class="node"><title>19</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="862,102 862,62 918,62 918,102 862,102"/>
+<text xml:space="preserve" text-anchor="middle" x="890" y="89.2" font-family="Times,serif" font-size="20.00" fill="#636e72">19</text>
+</g>
+<g class="node"><title>4</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="946,102 946,62 1002,62 1002,102 946,102"/>
+<text xml:space="preserve" text-anchor="middle" x="974" y="89.2" font-family="Times,serif" font-size="20.00" fill="#636e72">4</text>
+</g>
+<g class="node"><title>17</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="1030,102 1030,62 1086,62 1086,102 1030,102"/>
+<text xml:space="preserve" text-anchor="middle" x="1058" y="89.2" font-family="Times,serif" font-size="20.00" fill="#636e72">17</text>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.4" d="M946.00,82.00L928.76,82.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.4" points="929.00,78.15 918.00,82.00 929.00,85.85 929.00,78.15"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.4" d="M1030.00,82.00L1012.76,82.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.4" points="1013.00,78.15 1002.00,82.00 1013.00,85.85 1013.00,78.15"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M890.00,105.00C893.36,108.50 896.16,120.50 910.16,126.00C924.16,131.50 952.72,138.00 974.00,138.00C995.28,138.00 1023.84,131.67 1037.84,126.00C1051.84,120.33 1054.64,107.67 1050.73,111.93"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="1053.41,114.71 1058.00,104.00 1047.73,109.51 1053.41,114.71"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M894.00,34.00L877.30,52.09"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="874.63,49.31 870.00,60.00 880.29,54.53 874.63,49.31"/>
+</g>
+<g class="node"><title>blockHead</title>
+<text xml:space="preserve" text-anchor="start" x="896" y="26" font-family="Times,serif" font-size="20.00" fill="#636e72">blockHead</text>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M446.00,82.00L471.24,82.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="471.00,85.85 482.00,82.00 471.00,78.15 471.00,85.85"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M814.00,82.00L839.24,82.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="839.00,85.85 850.00,82.00 839.00,78.15 839.00,85.85"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M1098.00,82.00L1115.24,82.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="1115.00,85.85 1126.00,82.00 1115.00,78.15 1115.00,85.85"/>
+</g>
+<g class="node"><title>/</title>
+<text xml:space="preserve" text-anchor="start" x="1132" y="90" font-family="Times,serif" font-size="22.00" fill="#636e72">/</text>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M58.00,-28.00L39.61,-9.61"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="37.06,-12.50 32.00,-2.00 42.50,-7.06 37.06,-12.50"/>
+</g>
+<g class="node"><title>List Head</title>
+<text xml:space="preserve" text-anchor="start" x="64" y="-32" font-family="Times,serif" font-size="20.00" fill="#636e72">List Head</text>
+</g>
+<g class="node"><title>block</title>
+<polygon fill="none" stroke="#636e72" stroke-width="1.5" points="30,402 30,250 362,250 362,402 30,402"/>
+</g>
+<g class="node"><title>10</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="42,352 42,312 98,312 98,352 42,352"/>
+<text xml:space="preserve" text-anchor="middle" x="70" y="339.2" font-family="Times,serif" font-size="20.00" fill="#636e72">10</text>
+</g>
+<g class="node"><title>1</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="126,352 126,312 182,312 182,352 126,352"/>
+<text xml:space="preserve" text-anchor="middle" x="154" y="339.2" font-family="Times,serif" font-size="20.00" fill="#636e72">1</text>
+</g>
+<g class="node"><title>22</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="210,352 210,312 266,312 266,352 210,352"/>
+<text xml:space="preserve" text-anchor="middle" x="238" y="339.2" font-family="Times,serif" font-size="20.00" fill="#636e72">22</text>
+</g>
+<g class="node"><title>30</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="294,352 294,312 350,312 350,352 294,352"/>
+<text xml:space="preserve" text-anchor="middle" x="322" y="339.2" font-family="Times,serif" font-size="20.00" fill="#636e72">30</text>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.4" d="M126.00,332.00L108.76,332.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.4" points="109.00,328.15 98.00,332.00 109.00,335.85 109.00,328.15"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.4" d="M210.00,332.00L192.76,332.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.4" points="193.00,328.15 182.00,332.00 193.00,335.85 193.00,328.15"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.4" d="M294.00,332.00L276.76,332.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.4" points="277.00,328.15 266.00,332.00 277.00,335.85 277.00,328.15"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M70.00,355.00C75.04,358.50 79.24,370.50 100.24,376.00C121.24,381.50 164.08,388.00 196.00,388.00C227.92,388.00 270.76,381.67 291.76,376.00C312.76,370.33 316.96,357.67 313.30,360.33"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="315.37,363.58 322.00,354.00 310.84,357.36 315.37,363.58"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M74.00,284.00L57.30,302.09"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="54.63,299.31 50.00,310.00 60.29,304.53 54.63,299.31"/>
+</g>
+<g class="node"><title>blockHead</title>
+<text xml:space="preserve" text-anchor="start" x="76" y="276" font-family="Times,serif" font-size="20.00" fill="#636e72">blockHead</text>
+</g>
+<g class="node"><title>block</title>
+<polygon fill="none" stroke="#636e72" stroke-width="1.5" points="398,402 398,250 730,250 730,402 398,402"/>
+</g>
+<g class="node"><title>6</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="410,352 410,312 466,312 466,352 410,352"/>
+<text xml:space="preserve" text-anchor="middle" x="438" y="339.2" font-family="Times,serif" font-size="20.00" fill="#636e72">6</text>
+</g>
+<g class="node"><title>70</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="494,352 494,312 550,312 550,352 494,352"/>
+<text xml:space="preserve" text-anchor="middle" x="522" y="339.2" font-family="Times,serif" font-size="20.00" fill="#636e72">70</text>
+</g>
+<g class="node"><title>3</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="578,352 578,312 634,312 634,352 578,352"/>
+<text xml:space="preserve" text-anchor="middle" x="606" y="339.2" font-family="Times,serif" font-size="20.00" fill="#636e72">3</text>
+</g>
+<g class="node"><title>45</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="662,352 662,312 718,312 718,352 662,352"/>
+<text xml:space="preserve" text-anchor="middle" x="690" y="339.2" font-family="Times,serif" font-size="20.00" fill="#636e72">45</text>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.4" d="M494.00,332.00L476.76,332.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.4" points="477.00,328.15 466.00,332.00 477.00,335.85 477.00,328.15"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.4" d="M578.00,332.00L560.76,332.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.4" points="561.00,328.15 550.00,332.00 561.00,335.85 561.00,328.15"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.4" d="M662.00,332.00L644.76,332.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.4" points="645.00,328.15 634.00,332.00 645.00,335.85 645.00,328.15"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M438.00,355.00C443.04,358.50 447.24,370.50 468.24,376.00C489.24,381.50 532.08,388.00 564.00,388.00C595.92,388.00 638.76,381.67 659.76,376.00C680.76,370.33 684.96,357.67 681.30,360.33"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="683.37,363.58 690.00,354.00 678.84,357.36 683.37,363.58"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M464.00,284.00L447.30,302.09"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="444.63,299.31 440.00,310.00 450.29,304.53 444.63,299.31"/>
+</g>
+<g class="node"><title>blockHead</title>
+<text xml:space="preserve" text-anchor="start" x="466" y="276" font-family="Times,serif" font-size="20.00" fill="#636e72">blockHead</text>
+</g>
+<g class="node"><title>block</title>
+<polygon fill="none" stroke="#636e72" stroke-width="1.5" points="766,402 766,250 1098,250 1098,402 766,402"/>
+</g>
+<g class="node"><title>2</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="778,352 778,312 834,312 834,352 778,352"/>
+<text xml:space="preserve" text-anchor="middle" x="806" y="339.2" font-family="Times,serif" font-size="20.00" fill="#636e72">2</text>
+</g>
+<g class="node"><title>19</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="862,352 862,312 918,312 918,352 862,352"/>
+<text xml:space="preserve" text-anchor="middle" x="890" y="339.2" font-family="Times,serif" font-size="20.00" fill="#636e72">19</text>
+</g>
+<g class="node"><title>4</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="946,352 946,312 1002,312 1002,352 946,352"/>
+<text xml:space="preserve" text-anchor="middle" x="974" y="339.2" font-family="Times,serif" font-size="20.00" fill="#636e72">4</text>
+</g>
+<g class="node"><title>17</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="1030,352 1030,312 1086,312 1086,352 1030,352"/>
+<text xml:space="preserve" text-anchor="middle" x="1058" y="339.2" font-family="Times,serif" font-size="20.00" fill="#636e72">17</text>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.4" d="M862.00,332.00L844.76,332.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.4" points="845.00,328.15 834.00,332.00 845.00,335.85 845.00,328.15"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.4" d="M946.00,332.00L928.76,332.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.4" points="929.00,328.15 918.00,332.00 929.00,335.85 929.00,328.15"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.4" d="M1030.00,332.00L1012.76,332.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.4" points="1013.00,328.15 1002.00,332.00 1013.00,335.85 1013.00,328.15"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M806.00,355.00C811.04,358.50 815.24,370.50 836.24,376.00C857.24,381.50 900.08,388.00 932.00,388.00C963.92,388.00 1006.76,381.67 1027.76,376.00C1048.76,370.33 1052.96,357.67 1049.30,360.33"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="1051.37,363.58 1058.00,354.00 1046.84,357.36 1051.37,363.58"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M832.00,284.00L815.30,302.09"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="812.63,299.31 808.00,310.00 818.29,304.53 812.63,299.31"/>
+</g>
+<g class="node"><title>blockHead</title>
+<text xml:space="preserve" text-anchor="start" x="834" y="276" font-family="Times,serif" font-size="20.00" fill="#636e72">blockHead</text>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M362.00,332.00L387.24,332.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="387.00,335.85 398.00,332.00 387.00,328.15 387.00,335.85"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M730.00,332.00L755.24,332.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="755.00,335.85 766.00,332.00 755.00,328.15 755.00,335.85"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M1098.00,332.00L1115.24,332.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="1115.00,335.85 1126.00,332.00 1115.00,328.15 1115.00,335.85"/>
+</g>
+<g class="node"><title>/</title>
+<text xml:space="preserve" text-anchor="start" x="1132" y="340" font-family="Times,serif" font-size="22.00" fill="#636e72">/</text>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2.6" d="M58.00,222.00L39.61,240.39"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2.6" points="37.06,237.50 32.00,248.00 42.50,242.94 37.06,237.50"/>
+</g>
+<g class="node"><title>List Head</title>
+<text xml:space="preserve" text-anchor="start" x="64" y="218" font-family="Times,serif" font-size="20.00" fill="#636e72">List Head</text>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2" stroke-dasharray="5,4" d="M414.00,102.00L417.79,299.24"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="413.94,299.08 418.00,310.00 421.64,298.93 413.94,299.08"/>
+</g>
+<g class="node"><title>Shifting element</title>
+<text xml:space="preserve" text-anchor="start" x="428" y="220" font-family="Times,serif" font-size="18.00" fill="#636e72">Shifting element</text>
+</g>
+<g class="edge">
+<path fill="none" stroke="#636e72" stroke-width="2" stroke-dasharray="5,4" d="M782.00,102.00L785.79,299.24"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="781.94,299.08 786.00,310.00 789.64,298.93 781.94,299.08"/>
+</g>
+<g class="node"><title>Shifting element</title>
+<text xml:space="preserve" text-anchor="start" x="796" y="220" font-family="Times,serif" font-size="18.00" fill="#636e72">Shifting element</text>
+</g>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowYzkxNTBkNi1kNDBkLTQwYWUtYjY5NS0yZjA0YzM4NGUxZjYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaO9Dkt6tKQ6d2XlnL2NLZ2UAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5NTQ3MzkwZS05YWRlLTQ1ZDYtYmI2Ny0xZjhmZjU2MjZmN2RscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoJzxVwZHoUpnLrB/HY7VfiAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggYjgSk6fT/+X48fBgihT/SY5MS6vBpn/j/YPptgfC2NSkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHiDFtyC42nnhjx3kwRBRpYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMKD+hBieCLylWog/Q7vQECSI4f9i3etehNsLv20wJ6fZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVA1Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjBjOTE1MGQ2LWQ0MGQtNDBhZS1iNjk1LTJmMDRjMzg0ZTFmNi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjUwYjM2ODczLTc1NDItNDU2MC04MTVlLTY0Yzk1MDMwN2M2Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBiOBKTp9P/5fjx8GCKFP9JjkxLq8Gmf+P9g+m2B8LY1KJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggNCPdxS2vHLs1MW9Cus9N9uaEJYhOCzfgqF6jbkeTQOqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg51UBgx9JIkekJfo7u2otFzTcQbKar4T45ilCYEhsA+x0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGiuoXvApxQ+BrVLiljEuCkSeJz6Ckriw0kKN+lvpObUqDXYmxqrw1Aj7SFPcCN8qAd8qiPSgvnkj2XLMRXsMO4=</c2pa:manifest></metadata></svg>

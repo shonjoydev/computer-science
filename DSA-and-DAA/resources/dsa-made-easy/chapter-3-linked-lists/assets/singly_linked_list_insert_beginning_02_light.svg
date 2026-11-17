@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="786pt" height="166pt" viewBox="0.00 0.00 786.00 166.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 161.7)">
+<title>LinkedList</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<text xml:space="preserve" text-anchor="start" x="32" y="-143.5" font-family="Times,serif" font-size="18.00" fill="#dfe6e9">New node</text>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="33,-77.7 33,-133.7 103,-133.7 103,-77.7 33,-77.7"/>
+<text xml:space="preserve" text-anchor="start" x="49.68" y="-99.1" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">data</text>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="103,-77.7 103,-133.7 137,-133.7 137,-77.7 103,-77.7"/>
+</g>
+<!-- n2 -->
+<g id="node2" class="node">
+<title>n2</title>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="225,-78.2 225,-134.2 295,-134.2 295,-78.2 225,-78.2"/>
+<text xml:space="preserve" text-anchor="start" x="249" y="-99.6" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">15</text>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="295,-78.2 295,-134.2 329,-134.2 329,-78.2 295,-78.2"/>
+</g>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge1" class="edge">
+<title>n0:c-&gt;n2:w</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" stroke-dasharray="5,2" d="M131.72,-105.79C147.76,-105.91 179.32,-106.13 209.07,-106.19"/>
+<ellipse fill="#dfe6e9" stroke="#dfe6e9" stroke-width="2" cx="126.4" cy="-105.74" rx="4.4" ry="4.4"/>
+<polygon fill="#dfe6e9" stroke="#dfe6e9" stroke-width="2" points="208.97,-110.04 219.97,-106.2 208.98,-102.34 208.97,-110.04"/>
+</g>
+<!-- head -->
+<g id="node5" class="node">
+<title>head</title>
+<text xml:space="preserve" text-anchor="middle" x="68" y="-13.2" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">Head</text>
+</g>
+<!-- n0&#45;&gt;head -->
+<g id="edge5" class="edge">
+<title>n0-&gt;head</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M68,-64.83C68,-55.93 68,-47.04 68,-38.15"/>
+<polygon fill="#dfe6e9" stroke="#dfe6e9" stroke-width="2" points="64.15,-64.77 68,-75.77 71.85,-64.77 64.15,-64.77"/>
+</g>
+<!-- n3 -->
+<g id="node3" class="node">
+<title>n3</title>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="383,-78.2 383,-134.2 453,-134.2 453,-78.2 383,-78.2"/>
+<text xml:space="preserve" text-anchor="start" x="412.5" y="-99.6" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">7</text>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="453,-78.2 453,-134.2 487,-134.2 487,-78.2 453,-78.2"/>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge2" class="edge">
+<title>n2:c-&gt;n3</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M323.7,-106.2C334.54,-106.2 352.23,-106.2 370.3,-106.2"/>
+<ellipse fill="#dfe6e9" stroke="#dfe6e9" stroke-width="2" cx="318.4" cy="-106.2" rx="4.4" ry="4.4"/>
+<polygon fill="#dfe6e9" stroke="#dfe6e9" stroke-width="2" points="370.06,-110.05 381.06,-106.2 370.06,-102.35 370.06,-110.05"/>
+</g>
+<!-- n4 -->
+<g id="node4" class="node">
+<title>n4</title>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="541,-78.2 541,-134.2 611,-134.2 611,-78.2 541,-78.2"/>
+<text xml:space="preserve" text-anchor="start" x="565" y="-99.6" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">40</text>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="611,-78.2 611,-134.2 645,-134.2 645,-78.2 611,-78.2"/>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge3" class="edge">
+<title>n3:c-&gt;n4</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M481.7,-106.2C492.54,-106.2 510.23,-106.2 528.3,-106.2"/>
+<ellipse fill="#dfe6e9" stroke="#dfe6e9" stroke-width="2" cx="476.4" cy="-106.2" rx="4.4" ry="4.4"/>
+<polygon fill="#dfe6e9" stroke="#dfe6e9" stroke-width="2" points="528.06,-110.05 539.06,-106.2 528.06,-102.35 528.06,-110.05"/>
+</g>
+<!-- null -->
+<g id="node6" class="node">
+<title>null</title>
+<text xml:space="preserve" text-anchor="middle" x="738.9" y="-100.2" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">NULL</text>
+</g>
+<!-- n4&#45;&gt;null -->
+<g id="edge4" class="edge">
+<title>n4:c-&gt;null</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M639.64,-106.2C650.63,-106.2 668.62,-106.2 686.22,-106.2"/>
+<ellipse fill="#dfe6e9" stroke="#dfe6e9" stroke-width="2" cx="634.4" cy="-106.2" rx="4.4" ry="4.4"/>
+<polygon fill="#dfe6e9" stroke="#dfe6e9" stroke-width="2" points="686.09,-110.05 697.09,-106.2 686.09,-102.35 686.09,-110.05"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="715pt" height="240pt" viewBox="0.00 0.00 715.00 240.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 4)">
+<title>Circular linked list</title>
+<g id="node1" class="node">
+<title>Circular linked list</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="55.00,90.00 55.00,132.00 172.00,132.00 172.00,90.00 55.00,90.00"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M135.00,90.00L135.00,132.00"/>
+<text xml:space="preserve" text-anchor="middle" x="95.00" y="118.04" font-family="Times,serif" font-size="22.00" fill="#636e72">4</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="209.00,90.00 209.00,132.00 326.00,132.00 326.00,90.00 209.00,90.00"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M289.00,90.00L289.00,132.00"/>
+<text xml:space="preserve" text-anchor="middle" x="249.00" y="118.04" font-family="Times,serif" font-size="22.00" fill="#636e72">15</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="380.00,90.00 380.00,132.00 497.00,132.00 497.00,90.00 380.00,90.00"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M460.00,90.00L460.00,132.00"/>
+<text xml:space="preserve" text-anchor="middle" x="420.00" y="118.04" font-family="Times,serif" font-size="22.00" fill="#636e72">7</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="537.00,90.00 537.00,132.00 654.00,132.00 654.00,90.00 537.00,90.00"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M617.00,90.00L617.00,132.00"/>
+<text xml:space="preserve" text-anchor="middle" x="577.00" y="118.04" font-family="Times,serif" font-size="22.00" fill="#636e72">40</text>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M153.00,111.00L204.00,111.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="209.00,111.00 198.00,114.85 198.00,107.15 209.00,111.00"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M307.00,111.00L375.00,111.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="380.00,111.00 369.00,114.85 369.00,107.15 380.00,111.00"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M478.00,111.00L532.00,111.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="537.00,111.00 526.00,114.85 526.00,107.15 537.00,111.00"/>
+<polyline fill="none" stroke="#636e72" stroke-width="2" points="654.00,111.00 685.00,111.00 685.00,18.00 20.00,18.00 20.00,111.00 50.00,111.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="55.00,111.00 44.00,114.85 44.00,107.15 55.00,111.00"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M55.00,175.00L55.00,140.00"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="55.00,135.00 58.85,146.00 51.15,146.00 55.00,135.00"/>
+<text xml:space="preserve" text-anchor="start" x="48.00" y="215.00" font-family="Times,serif" font-size="18.00" fill="#636e72">Head</text>
+</g>
+</g>
+</svg>
