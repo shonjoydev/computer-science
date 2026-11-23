@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="559pt" height="417pt" viewBox="0.00 0.00 559.00 417.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 4)">
+<title>Max heap</title>
+<g id="node1" class="node">
+<title>Max heap</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="285" cy="46" rx="48" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="285.00" y="53.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">17</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="188" cy="181" rx="48" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="188.00" y="188.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">13</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="380" cy="181" rx="48" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="380.00" y="188.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">6</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="92" cy="331" rx="48" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="92.00" y="338.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">1</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="224" cy="331" rx="48" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="224.00" y="338.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">4</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="337" cy="331" rx="48" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="337.00" y="338.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">2</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="462" cy="331" rx="48" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="462.00" y="338.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">5</text>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M259.02,82.16L213.98,144.84"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M310.60,82.38L354.40,144.62"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M164.13,218.30L115.87,293.70"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M198.09,223.04L213.91,288.96"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M368.06,222.65L348.94,289.35"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M401.11,219.62L440.89,292.38"/>
+</g>
+</g>
+</svg>

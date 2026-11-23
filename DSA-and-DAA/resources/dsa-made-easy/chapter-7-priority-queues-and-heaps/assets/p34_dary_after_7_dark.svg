@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="604pt" height="409pt" viewBox="0.00 0.00 604.00 409.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 4)">
+<title>Tree</title>
+<g id="node1" class="node">
+<title>Tree</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="353" cy="55" rx="40" ry="40"/>
+<text xml:space="preserve" text-anchor="middle" x="353.00" y="62.04" font-family="Times,serif" font-size="22.00" fill="#636e72">9</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="258" cy="188" rx="40" ry="40"/>
+<text xml:space="preserve" text-anchor="middle" x="258.00" y="195.04" font-family="Times,serif" font-size="22.00" fill="#636e72">7</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="366" cy="188" rx="40" ry="40"/>
+<text xml:space="preserve" text-anchor="middle" x="366.00" y="195.04" font-family="Times,serif" font-size="22.00" fill="#636e72">6</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="474" cy="188" rx="40" ry="40"/>
+<text xml:space="preserve" text-anchor="middle" x="474.00" y="195.04" font-family="Times,serif" font-size="22.00" fill="#636e72">8</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="137" cy="336" rx="40" ry="40"/>
+<text xml:space="preserve" text-anchor="middle" x="137.00" y="343.04" font-family="Times,serif" font-size="22.00" fill="#636e72">3</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="255" cy="336" rx="40" ry="40"/>
+<text xml:space="preserve" text-anchor="middle" x="255.00" y="343.04" font-family="Times,serif" font-size="22.00" fill="#636e72">1</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="370" cy="336" rx="40" ry="40"/>
+<text xml:space="preserve" text-anchor="middle" x="370.00" y="343.04" font-family="Times,serif" font-size="22.00" fill="#636e72">5</text>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M329.75,87.55L281.25,155.45"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M356.89,94.81L362.11,148.19"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M379.92,84.59L447.08,158.41"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M232.68,218.97L162.32,305.03"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M257.19,227.99L255.81,296.01"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M282.14,219.90L345.86,304.10"/>
+</g>
+</g>
+</svg>

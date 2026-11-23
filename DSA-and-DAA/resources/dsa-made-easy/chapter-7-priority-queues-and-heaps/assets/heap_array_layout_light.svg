@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="833pt" height="168pt" viewBox="0.00 0.00 833.00 168.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 4)">
+<title>Heap as array</title>
+<g id="node1" class="node">
+<title>Heap as array</title>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="27.00,20.00 27.00,87.00 784.00,87.00 784.00,20.00 27.00,20.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M135.14,20.00L135.14,87.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M243.29,20.00L243.29,87.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M351.43,20.00L351.43,87.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M459.57,20.00L459.57,87.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M567.71,20.00L567.71,87.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M675.86,20.00L675.86,87.00"/>
+<text xml:space="preserve" text-anchor="middle" x="81.07" y="60.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">17</text>
+<text xml:space="preserve" text-anchor="middle" x="81.07" y="140.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">0</text>
+<text xml:space="preserve" text-anchor="middle" x="189.21" y="60.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">13</text>
+<text xml:space="preserve" text-anchor="middle" x="189.21" y="140.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">1</text>
+<text xml:space="preserve" text-anchor="middle" x="297.36" y="60.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">6</text>
+<text xml:space="preserve" text-anchor="middle" x="297.36" y="140.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">2</text>
+<text xml:space="preserve" text-anchor="middle" x="405.50" y="60.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">1</text>
+<text xml:space="preserve" text-anchor="middle" x="405.50" y="140.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">3</text>
+<text xml:space="preserve" text-anchor="middle" x="513.64" y="60.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">4</text>
+<text xml:space="preserve" text-anchor="middle" x="513.64" y="140.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">4</text>
+<text xml:space="preserve" text-anchor="middle" x="621.79" y="60.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">2</text>
+<text xml:space="preserve" text-anchor="middle" x="621.79" y="140.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">5</text>
+<text xml:space="preserve" text-anchor="middle" x="729.93" y="60.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">5</text>
+<text xml:space="preserve" text-anchor="middle" x="729.93" y="140.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">6</text>
+</g>
+</g>
+</svg>

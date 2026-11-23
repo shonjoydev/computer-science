@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="885pt" height="173pt" viewBox="0.00 0.00 885.00 173.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 4)">
+<title>Priority queue</title>
+<g id="node1" class="node">
+<title>Priority queue</title>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="237.00,22.00 237.00,150.00 631.00,150.00 631.00,22.00 237.00,22.00"/>
+<text xml:space="preserve" text-anchor="middle" x="434.00" y="95.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">Priority Queue</text>
+<text xml:space="preserve" text-anchor="middle" x="120.00" y="62.00" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">Insert</text>
+<text xml:space="preserve" text-anchor="middle" x="768.00" y="62.00" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">DeleteMax</text>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M15.00,89.00L232.00,89.00"/>
+<polygon fill="#dfe6e9" stroke="#dfe6e9" stroke-width="2" points="237.00,89.00 226.00,92.85 226.00,85.15 237.00,89.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M631.00,89.00L847.00,89.00"/>
+<polygon fill="#dfe6e9" stroke="#dfe6e9" stroke-width="2" points="852.00,89.00 841.00,92.85 841.00,85.15 852.00,89.00"/>
+</g>
+</g>
+</svg>

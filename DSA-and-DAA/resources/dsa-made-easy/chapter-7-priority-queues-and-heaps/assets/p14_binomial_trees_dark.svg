@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="910pt" height="427pt" viewBox="0.00 0.00 910.00 427.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 4)">
+<title>Binomial trees B0 to B3</title>
+<g id="node1" class="node">
+<title>Binomial trees B0 to B3</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="48" cy="60" rx="22" ry="26"/>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="228" cy="57" rx="22" ry="26"/>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="228" cy="166" rx="22" ry="26"/>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="483" cy="57" rx="22" ry="26"/>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="420" cy="165" rx="22" ry="26"/>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="483" cy="165" rx="22" ry="26"/>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="420" cy="272" rx="22" ry="26"/>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="855" cy="57" rx="22" ry="26"/>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="733" cy="165" rx="22" ry="26"/>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="791" cy="165" rx="22" ry="26"/>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="855" cy="165" rx="22" ry="26"/>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="671" cy="272" rx="22" ry="26"/>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="733" cy="272" rx="22" ry="26"/>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="791" cy="272" rx="22" ry="26"/>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="671" cy="379" rx="22" ry="26"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M228.00,83.00L228.00,140.00"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M470.51,78.41L432.49,143.59"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M483.00,83.00L483.00,139.00"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M420.00,191.00L420.00,246.00"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M837.39,72.59L750.61,149.41"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M842.38,78.30L803.62,143.70"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M855.00,83.00L855.00,139.00"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M720.57,186.45L683.43,250.55"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M733.00,191.00L733.00,246.00"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M791.00,191.00L791.00,246.00"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M671.00,298.00L671.00,353.00"/>
+<text xml:space="preserve" text-anchor="middle" x="48.00" y="200.00" font-family="Times,serif" font-size="20.00" fill="#636e72"><tspan font-style="italic">B</tspan><tspan font-size="14" dy="6">0</tspan></text>
+<text xml:space="preserve" text-anchor="middle" x="228.00" y="265.00" font-family="Times,serif" font-size="20.00" fill="#636e72"><tspan font-style="italic">B</tspan><tspan font-size="14" dy="6">1</tspan></text>
+<text xml:space="preserve" text-anchor="middle" x="453.00" y="362.00" font-family="Times,serif" font-size="20.00" fill="#636e72"><tspan font-style="italic">B</tspan><tspan font-size="14" dy="6">2</tspan></text>
+<text xml:space="preserve" text-anchor="middle" x="762.00" y="388.00" font-family="Times,serif" font-size="20.00" fill="#636e72"><tspan font-style="italic">B</tspan><tspan font-size="14" dy="6">3</tspan></text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="881pt" height="580pt" viewBox="0.00 0.00 881.00 580.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 4)">
+<title>Heapify first non-leaf node</title>
+<g id="node1" class="node">
+<title>Heapify first non-leaf node</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="343" cy="57" rx="38" ry="38"/>
+<text xml:space="preserve" text-anchor="middle" x="343.00" y="64.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">1</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="197" cy="189" rx="38" ry="38"/>
+<text xml:space="preserve" text-anchor="middle" x="197.00" y="196.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">5</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="487" cy="203" rx="38" ry="38"/>
+<text xml:space="preserve" text-anchor="middle" x="487.00" y="210.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">14</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="123" cy="332" rx="38" ry="38"/>
+<text xml:space="preserve" text-anchor="middle" x="123.00" y="339.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">2</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="272" cy="332" rx="38" ry="38"/>
+<text xml:space="preserve" text-anchor="middle" x="272.00" y="339.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">10</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" stroke-dasharray="6,4" cx="431" cy="332" rx="38" ry="38"/>
+<text xml:space="preserve" text-anchor="middle" x="431.00" y="339.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">21</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="550" cy="332" rx="38" ry="38"/>
+<text xml:space="preserve" text-anchor="middle" x="550.00" y="339.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">18</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="49" cy="495" rx="38" ry="38"/>
+<text xml:space="preserve" text-anchor="middle" x="49.00" y="502.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">3</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="145" cy="495" rx="38" ry="38"/>
+<text xml:space="preserve" text-anchor="middle" x="145.00" y="502.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">11</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="236" cy="495" rx="38" ry="38"/>
+<text xml:space="preserve" text-anchor="middle" x="236.00" y="502.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">8</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="326" cy="495" rx="38" ry="38"/>
+<text xml:space="preserve" text-anchor="middle" x="326.00" y="502.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">7</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="414" cy="492" rx="38" ry="38"/>
+<text xml:space="preserve" text-anchor="middle" x="414.00" y="499.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">12</text>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M314.81,82.48L225.19,163.52"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M369.68,84.05L460.32,175.95"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M179.54,222.75L140.46,298.25"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M214.65,222.65L254.35,298.35"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M471.87,237.86L446.13,297.14"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M503.68,237.15L533.32,297.85"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M107.29,366.60L64.71,460.40"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M128.08,369.66L139.92,457.34"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M263.80,369.11L244.20,457.89"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M283.95,368.07L314.05,458.93"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M426.99,369.79L418.01,454.21"/>
+<text xml:space="preserve" text-anchor="start" x="548.00" y="458.00" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">(<tspan font-style="italic">h</tspan> → <tspan font-style="italic">count</tspan> − 1)/2 is the location</text>
+<text xml:space="preserve" text-anchor="start" x="548.00" y="490.00" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">of first non-leaf node</text>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M527.00,430.00L461.72,371.34"/>
+<polygon fill="#dfe6e9" stroke="#dfe6e9" stroke-width="2" points="458.00,368.00 468.76,372.49 463.61,378.22 458.00,368.00"/>
+</g>
+</g>
+</svg>

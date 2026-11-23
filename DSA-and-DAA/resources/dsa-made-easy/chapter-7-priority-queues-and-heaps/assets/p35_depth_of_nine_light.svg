@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880pt" height="652pt" viewBox="0.00 0.00 880.00 652.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 4)">
+<title>Skewed tree with subtrees</title>
+<g id="node1" class="node">
+<title>Skewed tree with subtrees</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="741" cy="65" rx="41" ry="41"/>
+<text xml:space="preserve" text-anchor="middle" x="741.00" y="72.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">1</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="662" cy="134" rx="41" ry="41"/>
+<text xml:space="preserve" text-anchor="middle" x="662.00" y="141.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">2</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="586" cy="194" rx="41" ry="41"/>
+<text xml:space="preserve" text-anchor="middle" x="586.00" y="201.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">3</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="504" cy="260" rx="41" ry="41"/>
+<text xml:space="preserve" text-anchor="middle" x="504.00" y="267.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">4</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="416" cy="325" rx="41" ry="41"/>
+<text xml:space="preserve" text-anchor="middle" x="416.00" y="332.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">5</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="334" cy="394" rx="41" ry="41"/>
+<text xml:space="preserve" text-anchor="middle" x="334.00" y="401.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">6</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="253" cy="457" rx="41" ry="41"/>
+<text xml:space="preserve" text-anchor="middle" x="253.00" y="464.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">7</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="171" cy="521" rx="41" ry="41"/>
+<text xml:space="preserve" text-anchor="middle" x="171.00" y="528.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">8</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="89" cy="581" rx="41" ry="41"/>
+<text xml:space="preserve" text-anchor="middle" x="89.00" y="588.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">9</text>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M710.12,91.97L692.88,107.03"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M774.46,88.70L813.00,116.00"/>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="813.00,116.00 779.00,169.00 847.00,169.00 813.00,116.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M629.82,159.41L618.18,168.59"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M694.86,158.52L725.00,181.00"/>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="725.00,181.00 691.00,234.00 759.00,234.00 725.00,181.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M554.06,219.71L535.94,234.29"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M618.87,218.50L641.00,235.00"/>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="641.00,235.00 607.00,288.00 675.00,288.00 641.00,235.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M471.02,284.36L448.98,300.64"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M535.00,286.83L556.00,305.00"/>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="556.00,305.00 522.00,358.00 590.00,358.00 556.00,305.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M384.63,351.40L365.37,367.60"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M448.99,349.34L477.00,370.00"/>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="477.00,370.00 443.00,423.00 511.00,423.00 477.00,370.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M301.64,419.17L285.36,431.83"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M366.52,418.97L390.00,437.00"/>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="390.00,437.00 356.00,490.00 424.00,490.00 390.00,437.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M220.68,482.23L203.32,495.77"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M287.03,479.87L317.00,500.00"/>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="317.00,500.00 283.00,553.00 351.00,553.00 317.00,500.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M137.91,545.21L122.09,556.79"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M202.04,547.78L222.00,565.00"/>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="222.00,565.00 188.00,618.00 256.00,618.00 222.00,565.00"/>
+</g>
+</g>
+</svg>

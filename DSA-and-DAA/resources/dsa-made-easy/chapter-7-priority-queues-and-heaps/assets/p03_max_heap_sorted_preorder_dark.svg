@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="595pt" height="359pt" viewBox="0.00 0.00 595.00 359.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 4)">
+<title>Binary tree root 7</title>
+<g id="node1" class="node">
+<title>Binary tree root 7</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="326" cy="62" rx="37" ry="37"/>
+<text xml:space="preserve" text-anchor="middle" x="326.00" y="69.04" font-family="Times,serif" font-size="22.00" fill="#636e72">7</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="206" cy="190" rx="37" ry="37"/>
+<text xml:space="preserve" text-anchor="middle" x="206.00" y="197.04" font-family="Times,serif" font-size="22.00" fill="#636e72">6</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="421" cy="177" rx="37" ry="37"/>
+<text xml:space="preserve" text-anchor="middle" x="421.00" y="184.04" font-family="Times,serif" font-size="22.00" fill="#636e72">3</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="126" cy="302" rx="37" ry="37"/>
+<text xml:space="preserve" text-anchor="middle" x="126.00" y="309.04" font-family="Times,serif" font-size="22.00" fill="#636e72">5</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="257" cy="302" rx="37" ry="37"/>
+<text xml:space="preserve" text-anchor="middle" x="257.00" y="309.04" font-family="Times,serif" font-size="22.00" fill="#636e72">4</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="357" cy="302" rx="37" ry="37"/>
+<text xml:space="preserve" text-anchor="middle" x="357.00" y="309.04" font-family="Times,serif" font-size="22.00" fill="#636e72">2</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="501" cy="302" rx="37" ry="37"/>
+<text xml:space="preserve" text-anchor="middle" x="501.00" y="309.04" font-family="Times,serif" font-size="22.00" fill="#636e72">1</text>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M300.69,88.99L231.31,163.01"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M349.56,90.53L397.44,148.47"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M184.49,220.11L147.51,271.89"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M221.33,223.67L241.67,268.33"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M404.14,209.93L373.86,269.07"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M440.94,208.16L481.06,270.84"/>
+<text xml:space="preserve" text-anchor="start" x="58.00" y="76.00" font-family="Times,serif" font-size="22.00" fill="#636e72">root</text>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M125,76C215,85 210,28 313.00,25.14"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="318.00,25.00 307.11,29.15 306.90,21.46 318.00,25.00"/>
+</g>
+</g>
+</svg>

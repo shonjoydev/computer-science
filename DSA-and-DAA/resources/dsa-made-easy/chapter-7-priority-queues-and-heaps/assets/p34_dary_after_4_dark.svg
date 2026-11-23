@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="841pt" height="379pt" viewBox="0.00 0.00 841.00 379.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 4)">
+<title>Tree</title>
+<g id="node1" class="node">
+<title>Tree</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="559" cy="65" rx="44" ry="40"/>
+<text xml:space="preserve" text-anchor="middle" x="559.00" y="72.04" font-family="Times,serif" font-size="22.00" fill="#636e72">10</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="211" cy="172" rx="44" ry="40"/>
+<text xml:space="preserve" text-anchor="middle" x="211.00" y="179.04" font-family="Times,serif" font-size="22.00" fill="#636e72">7</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="559" cy="175" rx="44" ry="40"/>
+<text xml:space="preserve" text-anchor="middle" x="559.00" y="182.04" font-family="Times,serif" font-size="22.00" fill="#636e72">9</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="745" cy="177" rx="44" ry="40"/>
+<text xml:space="preserve" text-anchor="middle" x="745.00" y="184.04" font-family="Times,serif" font-size="22.00" fill="#636e72">8</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="81" cy="311" rx="44" ry="40"/>
+<text xml:space="preserve" text-anchor="middle" x="81.00" y="318.04" font-family="Times,serif" font-size="22.00" fill="#636e72">3</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="205" cy="311" rx="44" ry="40"/>
+<text xml:space="preserve" text-anchor="middle" x="205.00" y="318.04" font-family="Times,serif" font-size="22.00" fill="#636e72">1</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="327" cy="311" rx="44" ry="40"/>
+<text xml:space="preserve" text-anchor="middle" x="327.00" y="318.04" font-family="Times,serif" font-size="22.00" fill="#636e72">5</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="451" cy="311" rx="44" ry="40"/>
+<text xml:space="preserve" text-anchor="middle" x="451.00" y="318.04" font-family="Times,serif" font-size="22.00" fill="#636e72">2</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="559" cy="306" rx="44" ry="40"/>
+<text xml:space="preserve" text-anchor="middle" x="559.00" y="313.04" font-family="Times,serif" font-size="22.00" fill="#636e72">6</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="678" cy="306" rx="44" ry="40"/>
+<text xml:space="preserve" text-anchor="middle" x="678.00" y="313.04" font-family="Times,serif" font-size="22.00" fill="#636e72">4</text>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M517.32,77.82L252.68,159.18"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M559.00,105.00L559.00,135.00"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M595.68,87.09L708.32,154.91"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M182.50,202.47L109.50,280.53"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M209.27,211.97L206.73,271.03"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M237.59,203.87L300.41,279.13"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M533.25,207.43L476.75,278.57"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M559.00,215.00L559.00,266.00"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M587.02,205.84L649.98,275.16"/>
+</g>
+</g>
+</svg>

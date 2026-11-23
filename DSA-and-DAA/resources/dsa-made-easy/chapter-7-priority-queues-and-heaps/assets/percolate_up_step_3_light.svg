@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="842pt" height="521pt" viewBox="0.00 0.00 842.00 521.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 4)">
+<title>Heap insertion step 3</title>
+<g id="node1" class="node">
+<title>Heap insertion step 3</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="480" cy="45" rx="50" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="480.00" y="52.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">31</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="281" cy="171" rx="50" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="281.00" y="178.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">10</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" stroke-dasharray="6,4" cx="675" cy="182" rx="50" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="675.00" y="189.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">19</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="178" cy="306" rx="50" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="178.00" y="313.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">2</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="379" cy="306" rx="50" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="379.00" y="313.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">8</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" stroke-dasharray="6,4" cx="599" cy="306" rx="50" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="599.00" y="313.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">16</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="762" cy="306" rx="50" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="762.00" y="313.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">12</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="79" cy="456" rx="50" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="79.00" y="463.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">3</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="216" cy="456" rx="50" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="216.00" y="463.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">1</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="333" cy="456" rx="50" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="333.00" y="463.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">5</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="452" cy="456" rx="50" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="452.00" y="463.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">7</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="576" cy="456" rx="50" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="576.00" y="463.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">14</text>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M440.07,70.28L320.93,145.72"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M518.35,71.95L636.65,155.05"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M254.02,206.36L204.98,270.64"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M307.03,206.86L352.97,270.14"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" stroke-dasharray="6,4" d="M652.11,219.34L621.89,268.66"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M700.39,218.18L736.61,269.82"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M153.76,342.73L103.24,419.27"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M188.41,347.08L205.59,414.92"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M366.53,346.67L345.47,415.33"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M397.92,344.88L433.08,417.12"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M592.61,347.66L582.39,414.34"/>
+</g>
+</g>
+</svg>

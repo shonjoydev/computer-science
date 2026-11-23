@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="863pt" height="503pt" viewBox="0.00 0.00 863.00 503.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 4)">
+<title>Heap insertion step 1</title>
+<g id="node1" class="node">
+<title>Heap insertion step 1</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="479" cy="54" rx="49" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="479.00" y="61.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">31</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="281" cy="171" rx="49" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="281.00" y="178.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">10</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="669" cy="184" rx="49" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="669.00" y="191.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">16</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="183" cy="298" rx="49" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="183.00" y="305.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">9</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="378" cy="298" rx="49" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="378.00" y="305.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">8</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="595" cy="298" rx="49" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="595.00" y="305.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">14</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="752" cy="298" rx="49" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="752.00" y="305.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">12</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="84" cy="437" rx="49" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="84.00" y="444.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">3</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="219" cy="437" rx="49" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="219.00" y="444.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">1</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="334" cy="437" rx="49" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="334.00" y="444.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">5</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="451" cy="437" rx="49" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="451.00" y="444.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">7</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" stroke-dasharray="6,4" cx="571" cy="437" rx="49" ry="42"/>
+<text xml:space="preserve" text-anchor="middle" x="571.00" y="444.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">19</text>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M438.66,77.84L321.34,147.16"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M517.30,80.20L630.70,157.80"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M253.97,206.03L210.03,262.97"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M307.84,206.14L351.16,262.86"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M645.18,220.70L618.82,261.30"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M694.94,219.63L726.06,262.37"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M157.47,333.85L109.53,401.15"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M193.62,339.00L208.38,396.00"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M365.17,338.53L346.83,396.47"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M398.11,336.30L430.89,398.70"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M587.83,339.55L578.17,395.45"/>
+</g>
+</g>
+</svg>

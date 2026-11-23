@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="841pt" height="529pt" viewBox="0.00 0.00 841.00 529.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 4)">
+<title>Heap deletion step 1</title>
+<g id="node1" class="node">
+<title>Heap deletion step 1</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="500" cy="57" rx="48" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="500.00" y="64.04" font-family="Times,serif" font-size="22.00" fill="#636e72">31</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" stroke-dasharray="6,4" cx="307" cy="183" rx="48" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="307.00" y="190.04" font-family="Times,serif" font-size="22.00" fill="#636e72">1</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="668" cy="193" rx="48" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="668.00" y="200.04" font-family="Times,serif" font-size="22.00" fill="#636e72">21</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="210" cy="316" rx="48" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="210.00" y="323.04" font-family="Times,serif" font-size="22.00" fill="#636e72">9</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="403" cy="316" rx="48" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="403.00" y="323.04" font-family="Times,serif" font-size="22.00" fill="#636e72">10</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="545" cy="316" rx="48" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="545.00" y="323.04" font-family="Times,serif" font-size="22.00" fill="#636e72">12</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="765" cy="316" rx="48" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="765.00" y="323.04" font-family="Times,serif" font-size="22.00" fill="#636e72">18</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="115" cy="465" rx="48" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="115.00" y="472.04" font-family="Times,serif" font-size="22.00" fill="#636e72">3</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="246" cy="465" rx="48" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="246.00" y="472.04" font-family="Times,serif" font-size="22.00" fill="#636e72">2</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="358" cy="465" rx="48" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="358.00" y="472.04" font-family="Times,serif" font-size="22.00" fill="#636e72">8</text>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="485" cy="465" rx="48" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="485.00" y="472.04" font-family="Times,serif" font-size="22.00" fill="#636e72">7</text>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M461.21,82.33L345.79,157.67"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M535.61,85.83L632.39,164.17"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M280.75,219.00L236.25,280.00"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M333.06,219.11L376.94,279.89"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M635.97,225.03L577.03,283.97"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M695.70,228.12L737.30,280.88"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M186.19,353.34L138.81,427.66"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M220.15,358.03L235.85,422.97"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M390.46,357.51L370.54,423.49"/>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M424.23,354.57L463.77,426.43"/>
+</g>
+</g>
+</svg>

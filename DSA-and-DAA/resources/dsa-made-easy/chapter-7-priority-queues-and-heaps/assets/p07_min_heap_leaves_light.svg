@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="888pt" height="554pt" viewBox="0.00 0.00 888.00 554.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 4)">
+<title>Tree with dashed node</title>
+<g id="node1" class="node">
+<title>Tree with dashed node</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="503" cy="70" rx="52" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="503.00" y="77.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">1</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="297" cy="197" rx="52" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="297.00" y="204.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">5</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="703" cy="210" rx="52" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="703.00" y="217.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">14</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="192" cy="334" rx="52" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="192.00" y="341.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">2</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="399" cy="334" rx="52" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="399.00" y="341.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">10</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="626" cy="334" rx="52" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="626.00" y="341.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">21</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" stroke-dasharray="6,4" cx="792" cy="336" rx="52" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="792.00" y="343.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">18</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="89" cy="488" rx="52" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="89.00" y="495.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">3</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="230" cy="488" rx="52" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="230.00" y="495.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">11</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="352" cy="488" rx="52" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="352.00" y="495.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">28</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="473" cy="488" rx="52" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="473.00" y="495.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">37</text>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="601" cy="488" rx="52" ry="43"/>
+<text xml:space="preserve" text-anchor="middle" x="601.00" y="495.04" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">42</text>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M461.31,95.70L338.69,171.30"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M542.69,97.78L663.31,182.22"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M269.16,233.32L219.84,297.68"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M324.26,233.62L371.74,297.38"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M679.25,248.25L649.75,295.75"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M729.23,247.13L765.77,298.87"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M166.83,371.63L114.17,450.37"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M202.40,376.13L219.60,445.87"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M386.28,375.69L364.72,446.31"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M418.20,373.96L453.80,448.04"/>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M619.08,376.62L607.92,445.38"/>
+</g>
+</g>
+</svg>
