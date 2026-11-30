@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="715pt" height="550pt" viewBox="0.00 0.00 715.00 550.00" xmlns:c2pa="http://c2pa.org/manifest">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(0 0)">
+<title>FindOperation</title>
+<!-- L1 -->
+<g id="node1" class="node">
+<title>L1</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="175" cy="78" rx="25" ry="25"/>
+<text xml:space="preserve" text-anchor="middle" x="175" y="85" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">1</text>
+</g>
+<!-- L2 -->
+<g id="node2" class="node">
+<title>L2</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="100" cy="212" rx="25" ry="25"/>
+<text xml:space="preserve" text-anchor="middle" x="100" y="219" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">2</text>
+</g>
+<!-- L3 -->
+<g id="node3" class="node">
+<title>L3</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="230" cy="212" rx="25" ry="25"/>
+<text xml:space="preserve" text-anchor="middle" x="230" y="219" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">3</text>
+</g>
+<!-- L4 -->
+<g id="node4" class="node">
+<title>L4</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="68" cy="380" rx="25" ry="25"/>
+<text xml:space="preserve" text-anchor="middle" x="68" y="387" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">4</text>
+</g>
+<!-- L5 -->
+<g id="node5" class="node">
+<title>L5</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="135" cy="380" rx="25" ry="25"/>
+<text xml:space="preserve" text-anchor="middle" x="135" y="387" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">5</text>
+</g>
+<!-- L6 -->
+<g id="node6" class="node">
+<title>L6</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="200" cy="380" rx="25" ry="25"/>
+<text xml:space="preserve" text-anchor="middle" x="200" y="387" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">6</text>
+</g>
+<!-- L7 -->
+<g id="node7" class="node">
+<title>L7</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="290" cy="380" rx="25" ry="25"/>
+<text xml:space="preserve" text-anchor="middle" x="290" y="387" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">7</text>
+</g>
+<!-- LX -->
+<g id="node8" class="node">
+<title>LX</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="50" cy="497" rx="25" ry="25"/>
+<text xml:space="preserve" text-anchor="middle" x="50" y="504" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">X</text>
+</g>
+<!-- 1&#45;&#45;2 -->
+<g id="edge9" class="edge">
+<title>1--2</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M162.79,99.82L112.21,190.18"/>
+</g>
+<!-- 1&#45;&#45;3 -->
+<g id="edge10" class="edge">
+<title>1--3</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M184.49,101.13L220.51,188.87"/>
+</g>
+<!-- 2&#45;&#45;4 -->
+<g id="edge11" class="edge">
+<title>2--4</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M95.32,236.56L72.68,355.44"/>
+</g>
+<!-- 2&#45;&#45;5 -->
+<g id="edge12" class="edge">
+<title>2--5</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M105.1,236.47L129.9,355.53"/>
+</g>
+<!-- 3&#45;&#45;6 -->
+<g id="edge13" class="edge">
+<title>3--6</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M225.61,236.61L204.39,355.39"/>
+</g>
+<!-- 3&#45;&#45;7 -->
+<g id="edge14" class="edge">
+<title>3--7</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M238.41,235.54L281.59,356.46"/>
+</g>
+<!-- 4&#45;&#45;X -->
+<g id="edge15" class="edge">
+<title>4--X</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M64.2,404.71L53.8,472.29"/>
+</g>
+<!-- L1loop -->
+<g id="edge16" class="edge">
+<title>L1loop</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M191,58.75C207,-8.2 326,60 210.76,78.44"/>
+<polygon fill="#dfe6e9" stroke="#dfe6e9" stroke-width="2" points="210.15,74.64 199.9,80.17 211.37,82.24 210.15,74.64"/>
+</g>
+<!-- cap1 -->
+<g id="node17" class="node">
+<title>cap1</title>
+<text xml:space="preserve" text-anchor="middle" x="155" y="468" font-family="Times,serif" font-size="18.00" fill="#dfe6e9">Before FIND(X)</text>
+</g>
+<!-- arrow -->
+<g id="node18" class="node">
+<title>arrow</title>
+<polygon fill="none" stroke="#dfe6e9" stroke-width="2" points="278,243 304,243 304,235 322,248 304,261 304,253 278,253 278,243"/>
+</g>
+<!-- R1 -->
+<g id="node19" class="node">
+<title>R1</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" stroke-dasharray="5,2" cx="555" cy="75" rx="25" ry="25"/>
+<text xml:space="preserve" text-anchor="middle" x="555" y="82" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">1</text>
+</g>
+<!-- R2 -->
+<g id="node20" class="node">
+<title>R2</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="478" cy="212" rx="25" ry="25"/>
+<text xml:space="preserve" text-anchor="middle" x="478" y="219" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">2</text>
+</g>
+<!-- R3 -->
+<g id="node21" class="node">
+<title>R3</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="610" cy="212" rx="25" ry="25"/>
+<text xml:space="preserve" text-anchor="middle" x="610" y="219" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">3</text>
+</g>
+<!-- R4 -->
+<g id="node22" class="node">
+<title>R4</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" stroke-dasharray="5,2" cx="440" cy="378" rx="25" ry="25"/>
+<text xml:space="preserve" text-anchor="middle" x="440" y="385" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">4</text>
+</g>
+<!-- R5 -->
+<g id="node23" class="node">
+<title>R5</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="510" cy="378" rx="25" ry="25"/>
+<text xml:space="preserve" text-anchor="middle" x="510" y="385" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">5</text>
+</g>
+<!-- R6 -->
+<g id="node24" class="node">
+<title>R6</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="578" cy="378" rx="25" ry="25"/>
+<text xml:space="preserve" text-anchor="middle" x="578" y="385" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">6</text>
+</g>
+<!-- R7 -->
+<g id="node25" class="node">
+<title>R7</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="660" cy="378" rx="25" ry="25"/>
+<text xml:space="preserve" text-anchor="middle" x="660" y="385" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">7</text>
+</g>
+<!-- RX -->
+<g id="node26" class="node">
+<title>RX</title>
+<ellipse fill="none" stroke="#dfe6e9" stroke-width="2" stroke-dasharray="5,2" cx="428" cy="497" rx="25" ry="25"/>
+<text xml:space="preserve" text-anchor="middle" x="428" y="504" font-family="Times,serif" font-size="20.00" fill="#dfe6e9">X</text>
+</g>
+<!-- 1&#45;&#45;2 -->
+<g id="edge27" class="edge">
+<title>1--2</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M542.75,96.79L490.25,190.21"/>
+</g>
+<!-- 1&#45;&#45;3 -->
+<g id="edge28" class="edge">
+<title>1--3</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M564.31,98.2L600.69,188.8"/>
+</g>
+<!-- 2&#45;&#45;5 -->
+<g id="edge29" class="edge">
+<title>2--5</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M482.73,236.55L505.27,353.45"/>
+</g>
+<!-- 3&#45;&#45;6 -->
+<g id="edge30" class="edge">
+<title>3--6</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M605.27,236.55L582.73,353.45"/>
+</g>
+<!-- 3&#45;&#45;7 -->
+<g id="edge31" class="edge">
+<title>3--7</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" d="M617.21,235.94L652.79,354.06"/>
+</g>
+<!-- R1loop -->
+<g id="edge32" class="edge">
+<title>R1loop</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" stroke-dasharray="5,2" d="M571,55.75C580,-11.2 670,57 590.63,74.77"/>
+<polygon fill="#dfe6e9" stroke="#dfe6e9" stroke-width="2" points="589.79,71.01 579.9,77.17 591.48,78.53 589.79,71.01"/>
+</g>
+<!-- 4&#45;&gt;1 -->
+<g id="edge33" class="edge">
+<title>4-&gt;1</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" stroke-dasharray="5,2" d="M440,352C390,250 430,110 520.3,88.54"/>
+<polygon fill="#dfe6e9" stroke="#dfe6e9" stroke-width="2" points="521.19,92.29 531,86 519.41,84.8 521.19,92.29"/>
+</g>
+<!-- X&#45;&gt;1 -->
+<g id="edge34" class="edge">
+<title>X-&gt;1</title>
+<path fill="none" stroke="#dfe6e9" stroke-width="2" stroke-dasharray="5,2" d="M409,483C280,450 330,150 519.79,74.09"/>
+<polygon fill="#dfe6e9" stroke="#dfe6e9" stroke-width="2" points="521.22,77.66 530,70 518.36,70.51 521.22,77.66"/>
+</g>
+<!-- cap2 -->
+<g id="node35" class="node">
+<title>cap2</title>
+<text xml:space="preserve" text-anchor="middle" x="515" y="468" font-family="Times,serif" font-size="18.00" fill="#dfe6e9">After FIND(X)</text>
+</g>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjMDU0NDQ2Yy0xNGQzLTQ3MjktOTY2Zi05NmI4ODgzOWUwNDEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMo38iIoyGcApxw81U92fuQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphNzFkZDU3My1iNDA2LTRjYjItOGE3NC0yMDI3MDBjZTQyNGRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoq3NyVMk44iTEIgrSEh0JoQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggYUZIzBslkSlWqxS75h+GUFyMAj4NU9PxG8DJuOY/n3+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDGjkteDEDCJTgZX8w5MiiMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIALiLdlW6CP1Wh27d+9hhPtqypsM/KNMGYNsTLTbNHQRZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSI4Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmMwNTQ0NDZjLTE0ZDMtNDcyOS05NjZmLTk2Yjg4ODM5ZTA0MS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjdlNzI0Zjg2LWI1OTYtNDQ5YS1iMGY3LTBkYTU1OTk4NmY4ZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBhRkjMGyWRKVarFLvmH4ZQXIwCPg1T0/EbwMm45j+ff6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggDkE0WUTAvR+hoSPuT1nsPWNQdCuYN/lWh6Is/CKkgz6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgginNjTd2Z20ao3UzD35PPBbXax0fOUig4cmU6fFqkPIx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDbFcD6wMhg3Vug3Qw2P48vtbZBh6CzGuDIDtYN/jf17EF8dNSvxHnJpfIl4ELl16rqk/XAosvOfOXQoDQMSrbM=</c2pa:manifest></metadata></svg>

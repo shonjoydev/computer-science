@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="725pt" height="715pt" viewBox="0.00 0.00 725.00 715.00" xmlns:c2pa="http://c2pa.org/manifest">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(0 0)">
+<title>ParentArrayUnion</title>
+<!-- a0 -->
+<g id="node1" class="node">
+<title>a0</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="48" cy="83" rx="22" ry="22"/>
+<text xml:space="preserve" text-anchor="middle" x="48" y="90" font-family="Times,serif" font-size="20.00" fill="#636e72">0</text>
+</g>
+<!-- a1 -->
+<g id="node2" class="node">
+<title>a1</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" stroke-dasharray="5,2" cx="152" cy="172" rx="22" ry="22"/>
+<text xml:space="preserve" text-anchor="middle" x="152" y="179" font-family="Times,serif" font-size="20.00" fill="#636e72">1</text>
+</g>
+<!-- a2 -->
+<g id="node3" class="node">
+<title>a2</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" stroke-dasharray="5,2" cx="222" cy="83" rx="22" ry="22"/>
+<text xml:space="preserve" text-anchor="middle" x="222" y="90" font-family="Times,serif" font-size="20.00" fill="#636e72">2</text>
+</g>
+<!-- a3 -->
+<g id="node4" class="node">
+<title>a3</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="342" cy="92" rx="22" ry="22"/>
+<text xml:space="preserve" text-anchor="middle" x="342" y="99" font-family="Times,serif" font-size="20.00" fill="#636e72">3</text>
+</g>
+<!-- a4 -->
+<g id="node5" class="node">
+<title>a4</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="451" cy="92" rx="22" ry="22"/>
+<text xml:space="preserve" text-anchor="middle" x="451" y="99" font-family="Times,serif" font-size="20.00" fill="#636e72">4</text>
+</g>
+<!-- a5 -->
+<g id="node6" class="node">
+<title>a5</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="555" cy="180" rx="22" ry="22"/>
+<text xml:space="preserve" text-anchor="middle" x="555" y="187" font-family="Times,serif" font-size="20.00" fill="#636e72">5</text>
+</g>
+<!-- a6 -->
+<g id="node7" class="node">
+<title>a6</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="622" cy="92" rx="22" ry="22"/>
+<text xml:space="preserve" text-anchor="middle" x="622" y="99" font-family="Times,serif" font-size="20.00" fill="#636e72">6</text>
+</g>
+<!-- al0 -->
+<g id="edge8" class="edge">
+<title>al0</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M62.08,66.06C68.6,-7 142,63 80.44,81.71"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="79.32,78.03 69.91,84.91 81.56,85.4 79.32,78.03"/>
+</g>
+<!-- al3 -->
+<g id="edge9" class="edge">
+<title>al3</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M356.08,75.06C362.6,2 436,72 374.44,90.71"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="373.32,87.03 363.91,93.91 375.56,94.4 373.32,87.03"/>
+</g>
+<!-- al4 -->
+<g id="edge10" class="edge">
+<title>al4</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M465.08,75.06C471.6,2 545,72 483.44,90.71"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="482.32,87.03 472.91,93.91 484.56,94.4 482.32,87.03"/>
+</g>
+<!-- al6 -->
+<g id="edge11" class="edge">
+<title>al6</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M636.08,75.06C642.6,2 716,72 654.44,90.71"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="653.32,87.03 643.91,93.91 655.56,94.4 653.32,87.03"/>
+</g>
+<!-- al2 -->
+<g id="edge12" class="edge">
+<title>al2</title>
+<path fill="none" stroke="#636e72" stroke-width="2" stroke-dasharray="5,2" d="M236.08,66.06C246.1,-15.5 334,60.5 254.53,82.04"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="253.52,78.32 243.91,84.91 255.54,85.75 253.52,78.32"/>
+</g>
+<!-- 1&#45;&gt;2 -->
+<g id="edge13" class="edge">
+<title>1-&gt;2</title>
+<path fill="none" stroke="#636e72" stroke-width="2" stroke-dasharray="5,2" d="M165.6,154.71L201.6,108.94"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="204.63,111.32 208.4,100.29 198.57,106.56 204.63,111.32"/>
+</g>
+<!-- 5&#45;&gt;6 -->
+<g id="edge14" class="edge">
+<title>5-&gt;6</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M568.33,162.5L602.01,118.26"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="605.07,120.59 608.67,109.5 598.95,115.92 605.07,120.59"/>
+</g>
+<!-- ai0 -->
+<g id="node15" class="node">
+<title>ai0</title>
+<text xml:space="preserve" text-anchor="middle" x="50" y="271" font-family="Times,serif" font-size="18.00" fill="#636e72">0</text>
+</g>
+<!-- ai1 -->
+<g id="node16" class="node">
+<title>ai1</title>
+<text xml:space="preserve" text-anchor="middle" x="150" y="271" font-family="Times,serif" font-size="18.00" fill="#636e72">1</text>
+</g>
+<!-- ai2 -->
+<g id="node17" class="node">
+<title>ai2</title>
+<text xml:space="preserve" text-anchor="middle" x="212" y="271" font-family="Times,serif" font-size="18.00" fill="#636e72">2</text>
+</g>
+<!-- ai3 -->
+<g id="node18" class="node">
+<title>ai3</title>
+<text xml:space="preserve" text-anchor="middle" x="336" y="271" font-family="Times,serif" font-size="18.00" fill="#636e72">3</text>
+</g>
+<!-- ai4 -->
+<g id="node19" class="node">
+<title>ai4</title>
+<text xml:space="preserve" text-anchor="middle" x="441" y="271" font-family="Times,serif" font-size="18.00" fill="#636e72">4</text>
+</g>
+<!-- ai5 -->
+<g id="node20" class="node">
+<title>ai5</title>
+<text xml:space="preserve" text-anchor="middle" x="548" y="271" font-family="Times,serif" font-size="18.00" fill="#636e72">5</text>
+</g>
+<!-- ai6 -->
+<g id="node21" class="node">
+<title>ai6</title>
+<text xml:space="preserve" text-anchor="middle" x="617" y="271" font-family="Times,serif" font-size="18.00" fill="#636e72">6</text>
+</g>
+<!-- pa1 -->
+<g id="node22" class="node">
+<title>pa1</title>
+<text xml:space="preserve" text-anchor="middle" x="330" y="324" font-family="Times,serif" font-size="18.00" fill="#636e72">Parent Array</text>
+</g>
+<!-- cap -->
+<g id="node23" class="node">
+<title>cap</title>
+<text xml:space="preserve" text-anchor="start" x="28" y="366" font-family="Times,serif" font-size="18.00" fill="#636e72">After UNION(0,2)</text>
+</g>
+<!-- b0 -->
+<g id="node24" class="node">
+<title>b0</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" stroke-dasharray="5,2" cx="48" cy="538" rx="22" ry="22"/>
+<text xml:space="preserve" text-anchor="middle" x="48" y="545" font-family="Times,serif" font-size="20.00" fill="#636e72">0</text>
+</g>
+<!-- b1 -->
+<g id="node25" class="node">
+<title>b1</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="138" cy="538" rx="22" ry="22"/>
+<text xml:space="preserve" text-anchor="middle" x="138" y="545" font-family="Times,serif" font-size="20.00" fill="#636e72">1</text>
+</g>
+<!-- b2 -->
+<g id="node26" class="node">
+<title>b2</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="205" cy="455" rx="22" ry="22"/>
+<text xml:space="preserve" text-anchor="middle" x="205" y="462" font-family="Times,serif" font-size="20.00" fill="#636e72">2</text>
+</g>
+<!-- b3 -->
+<g id="node27" class="node">
+<title>b3</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="333" cy="442" rx="22" ry="22"/>
+<text xml:space="preserve" text-anchor="middle" x="333" y="449" font-family="Times,serif" font-size="20.00" fill="#636e72">3</text>
+</g>
+<!-- b4 -->
+<g id="node28" class="node">
+<title>b4</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="450" cy="442" rx="22" ry="22"/>
+<text xml:space="preserve" text-anchor="middle" x="450" y="449" font-family="Times,serif" font-size="20.00" fill="#636e72">4</text>
+</g>
+<!-- b5 -->
+<g id="node29" class="node">
+<title>b5</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="555" cy="525" rx="22" ry="22"/>
+<text xml:space="preserve" text-anchor="middle" x="555" y="532" font-family="Times,serif" font-size="20.00" fill="#636e72">5</text>
+</g>
+<!-- b6 -->
+<g id="node30" class="node">
+<title>b6</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="622" cy="438" rx="22" ry="22"/>
+<text xml:space="preserve" text-anchor="middle" x="622" y="445" font-family="Times,serif" font-size="20.00" fill="#636e72">6</text>
+</g>
+<!-- bl2 -->
+<g id="edge31" class="edge">
+<title>bl2</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M219.08,438.06C227.35,356.5 308,432.5 237.44,453.74"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="236.34,450.06 226.91,456.91 238.55,457.43 236.34,450.06"/>
+</g>
+<!-- bl3 -->
+<g id="edge32" class="edge">
+<title>bl3</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M347.08,425.06C355.35,343.5 436,419.5 365.44,440.74"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="364.34,437.06 354.91,443.91 366.55,444.43 364.34,437.06"/>
+</g>
+<!-- bl4 -->
+<g id="edge33" class="edge">
+<title>bl4</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M464.08,425.06C472.35,343.5 553,419.5 482.44,440.74"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="481.34,437.06 471.91,443.91 483.55,444.43 481.34,437.06"/>
+</g>
+<!-- bl6 -->
+<g id="edge34" class="edge">
+<title>bl6</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M636.08,421.06C644.35,339.5 725,415.5 654.44,436.74"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="653.34,433.06 643.91,439.91 655.55,440.43 653.34,433.06"/>
+</g>
+<!-- 0&#45;&gt;2 -->
+<g id="edge35" class="edge">
+<title>0-&gt;2</title>
+<path fill="none" stroke="#636e72" stroke-width="2" stroke-dasharray="5,2" d="M67.45,527.72L175.83,470.42"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="177.63,473.83 185.55,465.28 174.03,467.02 177.63,473.83"/>
+</g>
+<!-- 1&#45;&gt;2b -->
+<g id="edge36" class="edge">
+<title>1-&gt;2b</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M151.82,520.88L184.27,480.68"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="187.27,483.1 191.18,472.12 181.28,478.26 187.27,483.1"/>
+</g>
+<!-- 5&#45;&gt;6b -->
+<g id="edge37" class="edge">
+<title>5-&gt;6b</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M568.42,507.57L601.87,464.15"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="604.92,466.49 608.58,455.43 598.81,461.8 604.92,466.49"/>
+</g>
+<!-- bi0 -->
+<g id="node38" class="node">
+<title>bi0</title>
+<text xml:space="preserve" text-anchor="middle" x="47" y="643" font-family="Times,serif" font-size="18.00" fill="#636e72">0</text>
+</g>
+<!-- bi1 -->
+<g id="node39" class="node">
+<title>bi1</title>
+<text xml:space="preserve" text-anchor="middle" x="150" y="643" font-family="Times,serif" font-size="18.00" fill="#636e72">1</text>
+</g>
+<!-- bi2 -->
+<g id="node40" class="node">
+<title>bi2</title>
+<text xml:space="preserve" text-anchor="middle" x="213" y="643" font-family="Times,serif" font-size="18.00" fill="#636e72">2</text>
+</g>
+<!-- bi3 -->
+<g id="node41" class="node">
+<title>bi3</title>
+<text xml:space="preserve" text-anchor="middle" x="343" y="643" font-family="Times,serif" font-size="18.00" fill="#636e72">3</text>
+</g>
+<!-- bi4 -->
+<g id="node42" class="node">
+<title>bi4</title>
+<text xml:space="preserve" text-anchor="middle" x="451" y="643" font-family="Times,serif" font-size="18.00" fill="#636e72">4</text>
+</g>
+<!-- bi5 -->
+<g id="node43" class="node">
+<title>bi5</title>
+<text xml:space="preserve" text-anchor="middle" x="562" y="643" font-family="Times,serif" font-size="18.00" fill="#636e72">5</text>
+</g>
+<!-- bi6 -->
+<g id="node44" class="node">
+<title>bi6</title>
+<text xml:space="preserve" text-anchor="middle" x="633" y="643" font-family="Times,serif" font-size="18.00" fill="#636e72">6</text>
+</g>
+<!-- pa2 -->
+<g id="node45" class="node">
+<title>pa2</title>
+<text xml:space="preserve" text-anchor="middle" x="330" y="696" font-family="Times,serif" font-size="18.00" fill="#636e72">Parent Array</text>
+</g>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkYzRhNTRiYy0zZDc0LTQ2ZDgtYmQ5ZS1mOThhNzQ3MTBhMzQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPc4VwJvYPCP71/42LyNBeIAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjOTk1MmZlYy1kOWQ0LTQyZjYtYTNjZi1lN2JlNjI1NDAyMTdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNotFartCvi3Avr21G+PhUVIAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggSapPuw7HsG5H1kQPK8s0+IJJ7UqVzv1DXbathwSdyLykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKGNFbikGXtDK5XpWitB/PAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKRdITmEoYSJukjC4ZU2o4vKnh6U/ej8G4Gsr+nvkbGGZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS6hZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmRjNGE1NGJjLTNkNzQtNDZkOC1iZDllLWY5OGE3NDcxMGEzNC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmE2ZjdkN2EyLTY4ZjctNDllNi1iYjlmLTJjY2EzNGU1Njg4NnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBJqk+7DsewbkfWRA8ryzT4gkntSpXO/UNdtq2HBJ3IvKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggVFPjkLVNSNufSQ6Kx0ps+6N7ufa71zPG0yCXHg3MqR6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggqp+UvWjf55KvLGE0jD3lsXFxUS4fh+vBBf8+qfR9quF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGtYMtl50jLJvlQGx2ki6hjC0JytQC6FslHaSJJjBGSB0g84YHysNN3jX5goo3X7wSeexaS53GjfbWfmz+YNidU=</c2pa:manifest></metadata></svg>
