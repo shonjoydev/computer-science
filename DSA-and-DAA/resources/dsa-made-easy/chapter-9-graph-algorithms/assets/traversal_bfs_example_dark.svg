@@ -1,0 +1,776 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800pt" height="1635pt" viewBox="0 0 800 1635" xmlns:c2pa="http://c2pa.org/manifest">
+<title>BFS levels</title>
+<g id="file_a" transform="translate(0 0)">
+
+<!-- p1_A -->
+<g id="a_node1" class="node">
+<title>a1_A</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="50" cy="125" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="50" y="132" font-family="Times,serif" font-size="22.00" fill="#636e72">A</text>
+</g>
+<!-- p1_B -->
+<g id="a_node2" class="node">
+<title>a1_B</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="50" cy="225" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="50" y="232" font-family="Times,serif" font-size="22.00" fill="#636e72">B</text>
+</g>
+<!-- p1_H -->
+<g id="a_node3" class="node">
+<title>a1_H</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="170" cy="225" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="170" y="232" font-family="Times,serif" font-size="22.00" fill="#636e72">H</text>
+</g>
+<!-- p1_C -->
+<g id="a_node4" class="node">
+<title>a1_C</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="50" cy="335" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="50" y="342" font-family="Times,serif" font-size="22.00" fill="#636e72">C</text>
+</g>
+<!-- p1_E -->
+<g id="a_node5" class="node">
+<title>a1_E</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="170" cy="335" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="170" y="342" font-family="Times,serif" font-size="22.00" fill="#636e72">E</text>
+</g>
+<!-- p1_G -->
+<g id="a_node6" class="node">
+<title>a1_G</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="310" cy="335" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="310" y="342" font-family="Times,serif" font-size="22.00" fill="#636e72">G</text>
+</g>
+<!-- p1_D -->
+<g id="a_node7" class="node">
+<title>a1_D</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="50" cy="445" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="50" y="452" font-family="Times,serif" font-size="22.00" fill="#636e72">D</text>
+</g>
+<!-- p1_F -->
+<g id="a_node8" class="node">
+<title>a1_F</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="170" cy="445" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="170" y="452" font-family="Times,serif" font-size="22.00" fill="#636e72">F</text>
+</g>
+<!-- p1_A&#45;&#45;B -->
+<g id="a_edge9" class="edge">
+<title>a1_A--B</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M50,149L50,201"/>
+</g>
+<!-- p1_B&#45;&#45;H -->
+<g id="a_edge10" class="edge">
+<title>a1_B--H</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M76,225L144,225"/>
+</g>
+<!-- p1_B&#45;&#45;C -->
+<g id="a_edge11" class="edge">
+<title>a1_B--C</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M50,249L50,311"/>
+</g>
+<!-- p1_C&#45;&#45;E -->
+<g id="a_edge12" class="edge">
+<title>a1_C--E</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M76,335L144,335"/>
+</g>
+<!-- p1_H&#45;&#45;E -->
+<g id="a_edge13" class="edge">
+<title>a1_H--E</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M170,249L170,311"/>
+</g>
+<!-- p1_E&#45;&#45;G -->
+<g id="a_edge14" class="edge">
+<title>a1_E--G</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M196,335L284,335"/>
+</g>
+<!-- p1_C&#45;&#45;D -->
+<g id="a_edge15" class="edge">
+<title>a1_C--D</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M50,359L50,421"/>
+</g>
+<!-- p1_E&#45;&#45;F -->
+<g id="a_edge16" class="edge">
+<title>a1_E--F</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M170,359L170,421"/>
+</g>
+<!-- p1_text -->
+<g id="a_node17" class="node">
+<title>a1_text</title>
+<text xml:space="preserve" text-anchor="start" x="10" y="28" font-family="Times,serif" font-size="18.00" fill="#636e72">Starting vertex A is marked</text>
+<text xml:space="preserve" text-anchor="start" x="10" y="50" font-family="Times,serif" font-size="18.00" fill="#636e72">unvisited. Assume this is at</text>
+<text xml:space="preserve" text-anchor="start" x="10" y="72" font-family="Times,serif" font-size="18.00" fill="#636e72">level 0.</text>
+</g>
+<!-- p1_queue -->
+<g id="a_node18" class="node">
+<title>a1_queue</title>
+<text xml:space="preserve" text-anchor="start" x="180" y="151" font-family="Times,serif" font-size="18.00" fill="#636e72">Queue: A</text>
+</g>
+<!-- p1_label -->
+<g id="a_node19" class="node">
+<title>a1_label</title>
+<text xml:space="preserve" text-anchor="middle" x="140" y="501" font-family="Times,serif" font-size="18.00" fill="#636e72">Visited Table</text>
+</g>
+<!-- p1_table -->
+<g id="a_node20" class="node">
+<title>a1_table</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="50,510 50,536 72,536 72,510 50,510"/>
+<text xml:space="preserve" text-anchor="middle" x="61" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="72,510 72,536 94,536 94,510 72,510"/>
+<text xml:space="preserve" text-anchor="middle" x="83" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="94,510 94,536 116,536 116,510 94,510"/>
+<text xml:space="preserve" text-anchor="middle" x="105" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="116,510 116,536 138,536 138,510 116,510"/>
+<text xml:space="preserve" text-anchor="middle" x="127" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="138,510 138,536 160,536 160,510 138,510"/>
+<text xml:space="preserve" text-anchor="middle" x="149" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="160,510 160,536 182,536 182,510 160,510"/>
+<text xml:space="preserve" text-anchor="middle" x="171" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="182,510 182,536 204,536 204,510 182,510"/>
+<text xml:space="preserve" text-anchor="middle" x="193" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="204,510 204,536 226,536 226,510 204,510"/>
+<text xml:space="preserve" text-anchor="middle" x="215" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+</g>
+<!-- p2_A -->
+<g id="a_node21" class="node">
+<title>a2_A</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="450" cy="125" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="450" y="132" font-family="Times,serif" font-size="22.00" fill="#636e72">A</text>
+</g>
+<!-- p2_B -->
+<g id="a_node22" class="node">
+<title>a2_B</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="450" cy="225" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="450" y="232" font-family="Times,serif" font-size="22.00" fill="#636e72">B</text>
+</g>
+<!-- p2_H -->
+<g id="a_node23" class="node">
+<title>a2_H</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="570" cy="225" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="570" y="232" font-family="Times,serif" font-size="22.00" fill="#636e72">H</text>
+</g>
+<!-- p2_C -->
+<g id="a_node24" class="node">
+<title>a2_C</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="450" cy="335" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="450" y="342" font-family="Times,serif" font-size="22.00" fill="#636e72">C</text>
+</g>
+<!-- p2_E -->
+<g id="a_node25" class="node">
+<title>a2_E</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="570" cy="335" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="570" y="342" font-family="Times,serif" font-size="22.00" fill="#636e72">E</text>
+</g>
+<!-- p2_G -->
+<g id="a_node26" class="node">
+<title>a2_G</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="710" cy="335" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="710" y="342" font-family="Times,serif" font-size="22.00" fill="#636e72">G</text>
+</g>
+<!-- p2_D -->
+<g id="a_node27" class="node">
+<title>a2_D</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="450" cy="445" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="450" y="452" font-family="Times,serif" font-size="22.00" fill="#636e72">D</text>
+</g>
+<!-- p2_F -->
+<g id="a_node28" class="node">
+<title>a2_F</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="570" cy="445" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="570" y="452" font-family="Times,serif" font-size="22.00" fill="#636e72">F</text>
+</g>
+<!-- p2_A&#45;&#45;B -->
+<g id="a_edge29" class="edge">
+<title>a2_A--B</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M450,149L450,201"/>
+</g>
+<!-- p2_B&#45;&#45;H -->
+<g id="a_edge30" class="edge">
+<title>a2_B--H</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M476,225L544,225"/>
+</g>
+<!-- p2_B&#45;&#45;C -->
+<g id="a_edge31" class="edge">
+<title>a2_B--C</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M450,249L450,311"/>
+</g>
+<!-- p2_C&#45;&#45;E -->
+<g id="a_edge32" class="edge">
+<title>a2_C--E</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M476,335L544,335"/>
+</g>
+<!-- p2_H&#45;&#45;E -->
+<g id="a_edge33" class="edge">
+<title>a2_H--E</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M570,249L570,311"/>
+</g>
+<!-- p2_E&#45;&#45;G -->
+<g id="a_edge34" class="edge">
+<title>a2_E--G</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M596,335L684,335"/>
+</g>
+<!-- p2_C&#45;&#45;D -->
+<g id="a_edge35" class="edge">
+<title>a2_C--D</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M450,359L450,421"/>
+</g>
+<!-- p2_E&#45;&#45;F -->
+<g id="a_edge36" class="edge">
+<title>a2_E--F</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M570,359L570,421"/>
+</g>
+<!-- p2_level -->
+<g id="a_node37" class="node">
+<title>a2_level</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M410,225A40,40 0 1 1 490,225A40,40 0 1 1 410,225Z"/>
+</g>
+<!-- p2_text -->
+<g id="a_node38" class="node">
+<title>a2_text</title>
+<text xml:space="preserve" text-anchor="start" x="410" y="28" font-family="Times,serif" font-size="18.00" fill="#636e72">Vertex A is completed. Circled part is</text>
+<text xml:space="preserve" text-anchor="start" x="410" y="50" font-family="Times,serif" font-size="18.00" fill="#636e72">level 1 and added to Queue.</text>
+</g>
+<!-- p2_queue -->
+<g id="a_node39" class="node">
+<title>a2_queue</title>
+<text xml:space="preserve" text-anchor="start" x="580" y="151" font-family="Times,serif" font-size="18.00" fill="#636e72">Queue: B</text>
+</g>
+<!-- p2_label -->
+<g id="a_node40" class="node">
+<title>a2_label</title>
+<text xml:space="preserve" text-anchor="middle" x="540" y="501" font-family="Times,serif" font-size="18.00" fill="#636e72">Visited Table</text>
+</g>
+<!-- p2_table -->
+<g id="a_node41" class="node">
+<title>a2_table</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="450,510 450,536 472,536 472,510 450,510"/>
+<text xml:space="preserve" text-anchor="middle" x="461" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="472,510 472,536 494,536 494,510 472,510"/>
+<text xml:space="preserve" text-anchor="middle" x="483" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="494,510 494,536 516,536 516,510 494,510"/>
+<text xml:space="preserve" text-anchor="middle" x="505" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="516,510 516,536 538,536 538,510 516,510"/>
+<text xml:space="preserve" text-anchor="middle" x="527" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="538,510 538,536 560,536 560,510 538,510"/>
+<text xml:space="preserve" text-anchor="middle" x="549" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="560,510 560,536 582,536 582,510 560,510"/>
+<text xml:space="preserve" text-anchor="middle" x="571" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="582,510 582,536 604,536 604,510 582,510"/>
+<text xml:space="preserve" text-anchor="middle" x="593" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="604,510 604,536 626,536 626,510 604,510"/>
+<text xml:space="preserve" text-anchor="middle" x="615" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+</g>
+</g>
+<g id="file_b" transform="translate(0 545)">
+
+<!-- p1_A -->
+<g id="b_node1" class="node">
+<title>b1_A</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="50" cy="125" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="50" y="132" font-family="Times,serif" font-size="22.00" fill="#636e72">A</text>
+</g>
+<!-- p1_B -->
+<g id="b_node2" class="node">
+<title>b1_B</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="50" cy="225" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="50" y="232" font-family="Times,serif" font-size="22.00" fill="#636e72">B</text>
+</g>
+<!-- p1_H -->
+<g id="b_node3" class="node">
+<title>b1_H</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="170" cy="225" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="170" y="232" font-family="Times,serif" font-size="22.00" fill="#636e72">H</text>
+</g>
+<!-- p1_C -->
+<g id="b_node4" class="node">
+<title>b1_C</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="50" cy="335" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="50" y="342" font-family="Times,serif" font-size="22.00" fill="#636e72">C</text>
+</g>
+<!-- p1_E -->
+<g id="b_node5" class="node">
+<title>b1_E</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="170" cy="335" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="170" y="342" font-family="Times,serif" font-size="22.00" fill="#636e72">E</text>
+</g>
+<!-- p1_G -->
+<g id="b_node6" class="node">
+<title>b1_G</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="310" cy="335" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="310" y="342" font-family="Times,serif" font-size="22.00" fill="#636e72">G</text>
+</g>
+<!-- p1_D -->
+<g id="b_node7" class="node">
+<title>b1_D</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="50" cy="445" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="50" y="452" font-family="Times,serif" font-size="22.00" fill="#636e72">D</text>
+</g>
+<!-- p1_F -->
+<g id="b_node8" class="node">
+<title>b1_F</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="170" cy="445" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="170" y="452" font-family="Times,serif" font-size="22.00" fill="#636e72">F</text>
+</g>
+<!-- p1_A&#45;&#45;B -->
+<g id="b_edge9" class="edge">
+<title>b1_A--B</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M50,149L50,201"/>
+</g>
+<!-- p1_B&#45;&#45;H -->
+<g id="b_edge10" class="edge">
+<title>b1_B--H</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M76,225L144,225"/>
+</g>
+<!-- p1_B&#45;&#45;C -->
+<g id="b_edge11" class="edge">
+<title>b1_B--C</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M50,249L50,311"/>
+</g>
+<!-- p1_C&#45;&#45;E -->
+<g id="b_edge12" class="edge">
+<title>b1_C--E</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M76,335L144,335"/>
+</g>
+<!-- p1_H&#45;&#45;E -->
+<g id="b_edge13" class="edge">
+<title>b1_H--E</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M170,249L170,311"/>
+</g>
+<!-- p1_E&#45;&#45;G -->
+<g id="b_edge14" class="edge">
+<title>b1_E--G</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M196,335L284,335"/>
+</g>
+<!-- p1_C&#45;&#45;D -->
+<g id="b_edge15" class="edge">
+<title>b1_C--D</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M50,359L50,421"/>
+</g>
+<!-- p1_E&#45;&#45;F -->
+<g id="b_edge16" class="edge">
+<title>b1_E--F</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M170,359L170,421"/>
+</g>
+<!-- p1_level -->
+<g id="b_node17" class="node">
+<title>b1_level</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M77.03,364.49L197.03,254.49A40,40 0 0 0 142.97,195.51L22.97,305.51A40,40 0 0 0 77.03,364.49Z"/>
+</g>
+<!-- p1_text -->
+<g id="b_node18" class="node">
+<title>b1_text</title>
+<text xml:space="preserve" text-anchor="start" x="10" y="28" font-family="Times,serif" font-size="18.00" fill="#636e72">B is completed. Selected part is</text>
+<text xml:space="preserve" text-anchor="start" x="10" y="50" font-family="Times,serif" font-size="18.00" fill="#636e72">level 2 (add to Queue).</text>
+</g>
+<!-- p1_queue -->
+<g id="b_node19" class="node">
+<title>b1_queue</title>
+<text xml:space="preserve" text-anchor="start" x="180" y="151" font-family="Times,serif" font-size="18.00" fill="#636e72">Queue: C, H</text>
+</g>
+<!-- p1_label -->
+<g id="b_node20" class="node">
+<title>b1_label</title>
+<text xml:space="preserve" text-anchor="middle" x="140" y="501" font-family="Times,serif" font-size="18.00" fill="#636e72">Visited Table</text>
+</g>
+<!-- p1_table -->
+<g id="b_node21" class="node">
+<title>b1_table</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="50,510 50,536 72,536 72,510 50,510"/>
+<text xml:space="preserve" text-anchor="middle" x="61" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="72,510 72,536 94,536 94,510 72,510"/>
+<text xml:space="preserve" text-anchor="middle" x="83" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="94,510 94,536 116,536 116,510 94,510"/>
+<text xml:space="preserve" text-anchor="middle" x="105" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="116,510 116,536 138,536 138,510 116,510"/>
+<text xml:space="preserve" text-anchor="middle" x="127" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="138,510 138,536 160,536 160,510 138,510"/>
+<text xml:space="preserve" text-anchor="middle" x="149" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="160,510 160,536 182,536 182,510 160,510"/>
+<text xml:space="preserve" text-anchor="middle" x="171" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="182,510 182,536 204,536 204,510 182,510"/>
+<text xml:space="preserve" text-anchor="middle" x="193" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="204,510 204,536 226,536 226,510 204,510"/>
+<text xml:space="preserve" text-anchor="middle" x="215" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+</g>
+<!-- p2_A -->
+<g id="b_node22" class="node">
+<title>b2_A</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="450" cy="125" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="450" y="132" font-family="Times,serif" font-size="22.00" fill="#636e72">A</text>
+</g>
+<!-- p2_B -->
+<g id="b_node23" class="node">
+<title>b2_B</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="450" cy="225" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="450" y="232" font-family="Times,serif" font-size="22.00" fill="#636e72">B</text>
+</g>
+<!-- p2_H -->
+<g id="b_node24" class="node">
+<title>b2_H</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="570" cy="225" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="570" y="232" font-family="Times,serif" font-size="22.00" fill="#636e72">H</text>
+</g>
+<!-- p2_C -->
+<g id="b_node25" class="node">
+<title>b2_C</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="450" cy="335" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="450" y="342" font-family="Times,serif" font-size="22.00" fill="#636e72">C</text>
+</g>
+<!-- p2_E -->
+<g id="b_node26" class="node">
+<title>b2_E</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="570" cy="335" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="570" y="342" font-family="Times,serif" font-size="22.00" fill="#636e72">E</text>
+</g>
+<!-- p2_G -->
+<g id="b_node27" class="node">
+<title>b2_G</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="710" cy="335" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="710" y="342" font-family="Times,serif" font-size="22.00" fill="#636e72">G</text>
+</g>
+<!-- p2_D -->
+<g id="b_node28" class="node">
+<title>b2_D</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="450" cy="445" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="450" y="452" font-family="Times,serif" font-size="22.00" fill="#636e72">D</text>
+</g>
+<!-- p2_F -->
+<g id="b_node29" class="node">
+<title>b2_F</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="570" cy="445" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="570" y="452" font-family="Times,serif" font-size="22.00" fill="#636e72">F</text>
+</g>
+<!-- p2_A&#45;&#45;B -->
+<g id="b_edge30" class="edge">
+<title>b2_A--B</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M450,149L450,201"/>
+</g>
+<!-- p2_B&#45;&#45;H -->
+<g id="b_edge31" class="edge">
+<title>b2_B--H</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M476,225L544,225"/>
+</g>
+<!-- p2_B&#45;&#45;C -->
+<g id="b_edge32" class="edge">
+<title>b2_B--C</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M450,249L450,311"/>
+</g>
+<!-- p2_C&#45;&#45;E -->
+<g id="b_edge33" class="edge">
+<title>b2_C--E</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M476,335L544,335"/>
+</g>
+<!-- p2_H&#45;&#45;E -->
+<g id="b_edge34" class="edge">
+<title>b2_H--E</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M570,249L570,311"/>
+</g>
+<!-- p2_E&#45;&#45;G -->
+<g id="b_edge35" class="edge">
+<title>b2_E--G</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M596,335L684,335"/>
+</g>
+<!-- p2_C&#45;&#45;D -->
+<g id="b_edge36" class="edge">
+<title>b2_C--D</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M450,359L450,421"/>
+</g>
+<!-- p2_E&#45;&#45;F -->
+<g id="b_edge37" class="edge">
+<title>b2_E--F</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M570,359L570,421"/>
+</g>
+<!-- p2_level -->
+<g id="b_node38" class="node">
+<title>b2_level</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M477.03,474.49L597.03,364.49A40,40 0 0 0 542.97,305.51L422.97,415.51A40,40 0 0 0 477.03,474.49Z"/>
+</g>
+<!-- p2_text -->
+<g id="b_node39" class="node">
+<title>b2_text</title>
+<text xml:space="preserve" text-anchor="start" x="410" y="28" font-family="Times,serif" font-size="18.00" fill="#636e72">Vertices C and H are</text>
+<text xml:space="preserve" text-anchor="start" x="410" y="50" font-family="Times,serif" font-size="18.00" fill="#636e72">completed. Circled part is</text>
+<text xml:space="preserve" text-anchor="start" x="410" y="72" font-family="Times,serif" font-size="18.00" fill="#636e72">level 3 (add to Queue).</text>
+</g>
+<!-- p2_queue -->
+<g id="b_node40" class="node">
+<title>b2_queue</title>
+<text xml:space="preserve" text-anchor="start" x="580" y="151" font-family="Times,serif" font-size="18.00" fill="#636e72">Queue: D, E</text>
+</g>
+<!-- p2_label -->
+<g id="b_node41" class="node">
+<title>b2_label</title>
+<text xml:space="preserve" text-anchor="middle" x="540" y="501" font-family="Times,serif" font-size="18.00" fill="#636e72">Visited Table</text>
+</g>
+<!-- p2_table -->
+<g id="b_node42" class="node">
+<title>b2_table</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="450,510 450,536 472,536 472,510 450,510"/>
+<text xml:space="preserve" text-anchor="middle" x="461" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="472,510 472,536 494,536 494,510 472,510"/>
+<text xml:space="preserve" text-anchor="middle" x="483" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="494,510 494,536 516,536 516,510 494,510"/>
+<text xml:space="preserve" text-anchor="middle" x="505" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="516,510 516,536 538,536 538,510 516,510"/>
+<text xml:space="preserve" text-anchor="middle" x="527" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="538,510 538,536 560,536 560,510 538,510"/>
+<text xml:space="preserve" text-anchor="middle" x="549" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="560,510 560,536 582,536 582,510 560,510"/>
+<text xml:space="preserve" text-anchor="middle" x="571" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="582,510 582,536 604,536 604,510 582,510"/>
+<text xml:space="preserve" text-anchor="middle" x="593" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="604,510 604,536 626,536 626,510 604,510"/>
+<text xml:space="preserve" text-anchor="middle" x="615" y="530" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+</g>
+<!-- p3_A -->
+<g id="b_node43" class="node">
+<title>b3_A</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="50" cy="670" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="50" y="677" font-family="Times,serif" font-size="22.00" fill="#636e72">A</text>
+</g>
+<!-- p3_B -->
+<g id="b_node44" class="node">
+<title>b3_B</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="50" cy="770" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="50" y="777" font-family="Times,serif" font-size="22.00" fill="#636e72">B</text>
+</g>
+<!-- p3_H -->
+<g id="b_node45" class="node">
+<title>b3_H</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="170" cy="770" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="170" y="777" font-family="Times,serif" font-size="22.00" fill="#636e72">H</text>
+</g>
+<!-- p3_C -->
+<g id="b_node46" class="node">
+<title>b3_C</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="50" cy="880" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="50" y="887" font-family="Times,serif" font-size="22.00" fill="#636e72">C</text>
+</g>
+<!-- p3_E -->
+<g id="b_node47" class="node">
+<title>b3_E</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="170" cy="880" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="170" y="887" font-family="Times,serif" font-size="22.00" fill="#636e72">E</text>
+</g>
+<!-- p3_G -->
+<g id="b_node48" class="node">
+<title>b3_G</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="310" cy="880" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="310" y="887" font-family="Times,serif" font-size="22.00" fill="#636e72">G</text>
+</g>
+<!-- p3_D -->
+<g id="b_node49" class="node">
+<title>b3_D</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="50" cy="990" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="50" y="997" font-family="Times,serif" font-size="22.00" fill="#636e72">D</text>
+</g>
+<!-- p3_F -->
+<g id="b_node50" class="node">
+<title>b3_F</title>
+<ellipse fill="none" stroke="#636e72" stroke-width="2" cx="170" cy="990" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="170" y="997" font-family="Times,serif" font-size="22.00" fill="#636e72">F</text>
+</g>
+<!-- p3_A&#45;&#45;B -->
+<g id="b_edge51" class="edge">
+<title>b3_A--B</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M50,694L50,746"/>
+</g>
+<!-- p3_B&#45;&#45;H -->
+<g id="b_edge52" class="edge">
+<title>b3_B--H</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M76,770L144,770"/>
+</g>
+<!-- p3_B&#45;&#45;C -->
+<g id="b_edge53" class="edge">
+<title>b3_B--C</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M50,794L50,856"/>
+</g>
+<!-- p3_C&#45;&#45;E -->
+<g id="b_edge54" class="edge">
+<title>b3_C--E</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M76,880L144,880"/>
+</g>
+<!-- p3_H&#45;&#45;E -->
+<g id="b_edge55" class="edge">
+<title>b3_H--E</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M170,794L170,856"/>
+</g>
+<!-- p3_E&#45;&#45;G -->
+<g id="b_edge56" class="edge">
+<title>b3_E--G</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M196,880L284,880"/>
+</g>
+<!-- p3_C&#45;&#45;D -->
+<g id="b_edge57" class="edge">
+<title>b3_C--D</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M50,904L50,966"/>
+</g>
+<!-- p3_E&#45;&#45;F -->
+<g id="b_edge58" class="edge">
+<title>b3_E--F</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M170,904L170,966"/>
+</g>
+<!-- p3_level -->
+<g id="b_node59" class="node">
+<title>b3_level</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M194.71,1021.45L334.71,911.45A40,40 0 0 0 285.29,848.55L145.29,958.55A40,40 0 0 0 194.71,1021.45Z"/>
+</g>
+<!-- p3_text -->
+<g id="b_node60" class="node">
+<title>b3_text</title>
+<text xml:space="preserve" text-anchor="start" x="10" y="573" font-family="Times,serif" font-size="18.00" fill="#636e72">D and E are completed. F and</text>
+<text xml:space="preserve" text-anchor="start" x="10" y="595" font-family="Times,serif" font-size="18.00" fill="#636e72">G are marked with gray color</text>
+<text xml:space="preserve" text-anchor="start" x="10" y="617" font-family="Times,serif" font-size="18.00" fill="#636e72">(next level).</text>
+</g>
+<!-- p3_queue -->
+<g id="b_node61" class="node">
+<title>b3_queue</title>
+<text xml:space="preserve" text-anchor="start" x="180" y="696" font-family="Times,serif" font-size="18.00" fill="#636e72">Queue: F, G</text>
+</g>
+<!-- p3_label -->
+<g id="b_node62" class="node">
+<title>b3_label</title>
+<text xml:space="preserve" text-anchor="middle" x="140" y="1046" font-family="Times,serif" font-size="18.00" fill="#636e72">Visited Table</text>
+</g>
+<!-- p3_table -->
+<g id="b_node63" class="node">
+<title>b3_table</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="50,1055 50,1081 72,1081 72,1055 50,1055"/>
+<text xml:space="preserve" text-anchor="middle" x="61" y="1075" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="72,1055 72,1081 94,1081 94,1055 72,1055"/>
+<text xml:space="preserve" text-anchor="middle" x="83" y="1075" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="94,1055 94,1081 116,1081 116,1055 94,1055"/>
+<text xml:space="preserve" text-anchor="middle" x="105" y="1075" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="116,1055 116,1081 138,1081 138,1055 116,1055"/>
+<text xml:space="preserve" text-anchor="middle" x="127" y="1075" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="138,1055 138,1081 160,1081 160,1055 138,1055"/>
+<text xml:space="preserve" text-anchor="middle" x="149" y="1075" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="160,1055 160,1081 182,1081 182,1055 160,1055"/>
+<text xml:space="preserve" text-anchor="middle" x="171" y="1075" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="182,1055 182,1081 204,1081 204,1055 182,1055"/>
+<text xml:space="preserve" text-anchor="middle" x="193" y="1075" font-family="Times,serif" font-size="16.00" fill="#636e72">0</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="204,1055 204,1081 226,1081 226,1055 204,1055"/>
+<text xml:space="preserve" text-anchor="middle" x="215" y="1075" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+</g>
+<!-- p4_A -->
+<g id="b_node64" class="node">
+<title>b4_A</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="450" cy="670" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="450" y="677" font-family="Times,serif" font-size="22.00" fill="#636e72">A</text>
+</g>
+<!-- p4_B -->
+<g id="b_node65" class="node">
+<title>b4_B</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="450" cy="770" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="450" y="777" font-family="Times,serif" font-size="22.00" fill="#636e72">B</text>
+</g>
+<!-- p4_H -->
+<g id="b_node66" class="node">
+<title>b4_H</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="570" cy="770" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="570" y="777" font-family="Times,serif" font-size="22.00" fill="#636e72">H</text>
+</g>
+<!-- p4_C -->
+<g id="b_node67" class="node">
+<title>b4_C</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="450" cy="880" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="450" y="887" font-family="Times,serif" font-size="22.00" fill="#636e72">C</text>
+</g>
+<!-- p4_E -->
+<g id="b_node68" class="node">
+<title>b4_E</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="570" cy="880" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="570" y="887" font-family="Times,serif" font-size="22.00" fill="#636e72">E</text>
+</g>
+<!-- p4_G -->
+<g id="b_node69" class="node">
+<title>b4_G</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="710" cy="880" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="710" y="887" font-family="Times,serif" font-size="22.00" fill="#636e72">G</text>
+</g>
+<!-- p4_D -->
+<g id="b_node70" class="node">
+<title>b4_D</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="450" cy="990" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="450" y="997" font-family="Times,serif" font-size="22.00" fill="#636e72">D</text>
+</g>
+<!-- p4_F -->
+<g id="b_node71" class="node">
+<title>b4_F</title>
+<ellipse fill="#636e72" fill-opacity="0.35" stroke="#636e72" stroke-width="2" cx="570" cy="990" rx="26" ry="24"/>
+<text xml:space="preserve" text-anchor="middle" x="570" y="997" font-family="Times,serif" font-size="22.00" fill="#636e72">F</text>
+</g>
+<!-- p4_A&#45;&#45;B -->
+<g id="b_edge72" class="edge">
+<title>b4_A--B</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M450,694L450,746"/>
+</g>
+<!-- p4_B&#45;&#45;H -->
+<g id="b_edge73" class="edge">
+<title>b4_B--H</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M476,770L544,770"/>
+</g>
+<!-- p4_B&#45;&#45;C -->
+<g id="b_edge74" class="edge">
+<title>b4_B--C</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M450,794L450,856"/>
+</g>
+<!-- p4_C&#45;&#45;E -->
+<g id="b_edge75" class="edge">
+<title>b4_C--E</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M476,880L544,880"/>
+</g>
+<!-- p4_H&#45;&#45;E -->
+<g id="b_edge76" class="edge">
+<title>b4_H--E</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M570,794L570,856"/>
+</g>
+<!-- p4_E&#45;&#45;G -->
+<g id="b_edge77" class="edge">
+<title>b4_E--G</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M596,880L684,880"/>
+</g>
+<!-- p4_C&#45;&#45;D -->
+<g id="b_edge78" class="edge">
+<title>b4_C--D</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M450,904L450,966"/>
+</g>
+<!-- p4_E&#45;&#45;F -->
+<g id="b_edge79" class="edge">
+<title>b4_E--F</title>
+<path fill="none" stroke="#636e72" stroke-width="2" d="M570,904L570,966"/>
+</g>
+<!-- p4_text -->
+<g id="b_node80" class="node">
+<title>b4_text</title>
+<text xml:space="preserve" text-anchor="start" x="410" y="573" font-family="Times,serif" font-size="18.00" fill="#636e72">All vertices completed and</text>
+<text xml:space="preserve" text-anchor="start" x="410" y="595" font-family="Times,serif" font-size="18.00" fill="#636e72">Queue is empty.</text>
+</g>
+<!-- p4_queue -->
+<g id="b_node81" class="node">
+<title>b4_queue</title>
+<text xml:space="preserve" text-anchor="start" x="580" y="696" font-family="Times,serif" font-size="18.00" fill="#636e72">Queue: Empty</text>
+</g>
+<!-- p4_label -->
+<g id="b_node82" class="node">
+<title>b4_label</title>
+<text xml:space="preserve" text-anchor="middle" x="540" y="1046" font-family="Times,serif" font-size="18.00" fill="#636e72">Visited Table</text>
+</g>
+<!-- p4_table -->
+<g id="b_node83" class="node">
+<title>b4_table</title>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="450,1055 450,1081 472,1081 472,1055 450,1055"/>
+<text xml:space="preserve" text-anchor="middle" x="461" y="1075" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="472,1055 472,1081 494,1081 494,1055 472,1055"/>
+<text xml:space="preserve" text-anchor="middle" x="483" y="1075" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="494,1055 494,1081 516,1081 516,1055 494,1055"/>
+<text xml:space="preserve" text-anchor="middle" x="505" y="1075" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="516,1055 516,1081 538,1081 538,1055 516,1055"/>
+<text xml:space="preserve" text-anchor="middle" x="527" y="1075" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="538,1055 538,1081 560,1081 560,1055 538,1055"/>
+<text xml:space="preserve" text-anchor="middle" x="549" y="1075" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="560,1055 560,1081 582,1081 582,1055 560,1055"/>
+<text xml:space="preserve" text-anchor="middle" x="571" y="1075" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="582,1055 582,1081 604,1081 604,1055 582,1055"/>
+<text xml:space="preserve" text-anchor="middle" x="593" y="1075" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+<polygon fill="none" stroke="#636e72" stroke-width="2" points="604,1055 604,1081 626,1081 626,1055 604,1055"/>
+<text xml:space="preserve" text-anchor="middle" x="615" y="1075" font-family="Times,serif" font-size="16.00" fill="#636e72">1</text>
+</g>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5NDU0MDU0ZC0wM2EyLTRkNzctYmI2Mi1lYjI5M2I1MDM4MjIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLnyxM7XLRMIUTJCZGC27/EAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphZmRhMzRmZS1kNzcyLTQ1YWUtOTgzNi0zYmYyYjdkZDhjMzNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoUWqDWRCLAm0qvOKK1zq7ZgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggVLEJd/g72hCSKLro10RVxU8IPgzhoohfLUN1nfZn6JukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMiXDQCjMUWcbYsyqRwaQbsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDdPDZ7nAzRxerCpUrtjDBPTP7g2d920FbevS4fO3fHZZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GZ6lZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjk0NTQwNTRkLTAzYTItNGQ3Ny1iYjYyLWViMjkzYjUwMzgyMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjUyMGRlMzdmLTQzZWItNDliOC05MTFiLTEwODgxYzFkNmUwMnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBUsQl3+DvaEJIouujXRFXFTwg+DOGiiF8tQ3Wd9mfom6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggFSeZsERvojLfYucUWAXJDCy7taJ4YcRkf5X1GcFxkAWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggRwTUhlNw1AjdMYW9Mq37QG2UgbyI7PGwKQrHg8Sda7h0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQB3Y4hWlWBOX+83UQSAHD/QiykV0Wk6/Oii+laVbSSU32A9RSf677GvlUt2bpAVqXEGgyC51yKRKmrkL7j/dffg=</c2pa:manifest></metadata></svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600pt" height="235pt" viewBox="0.00 0.00 600.00 235.00">
+<g class="graph">
+<title>subgraph</title>
+<g class="edge"><title>A--B</title><path fill="none" stroke="#dfe6e9" stroke-width="2" d="M90.0,50.0L170.0,50.0"/>
+</g>
+<g class="edge"><title>A--C</title><path fill="none" stroke="#dfe6e9" stroke-width="2" d="M60.0,74.0L60.0,146.0"/>
+</g>
+<g class="edge"><title>B--D</title><path fill="none" stroke="#dfe6e9" stroke-width="2" d="M200.0,74.0L200.0,146.0"/>
+</g>
+<g class="edge"><title>C--D</title><path fill="none" stroke="#dfe6e9" stroke-width="2" d="M90.0,170.0L170.0,170.0"/>
+</g>
+<g class="edge"><title>A--D</title><path fill="none" stroke="#dfe6e9" stroke-width="2" d="M80.5,67.5L179.5,152.5"/>
+</g>
+<g class="edge"><title>A2--B2</title><path fill="none" stroke="#dfe6e9" stroke-width="2" d="M430.0,50.0L510.0,50.0"/>
+</g>
+<g class="edge"><title>A2--C2</title><path fill="none" stroke="#dfe6e9" stroke-width="2" d="M400.0,74.0L400.0,146.0"/>
+</g>
+<g class="node"><title>A</title><ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="60" cy="50" rx="30" ry="24"/><text text-anchor="middle" x="60" y="57" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">A</text></g>
+<g class="node"><title>B</title><ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="200" cy="50" rx="30" ry="24"/><text text-anchor="middle" x="200" y="57" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">B</text></g>
+<g class="node"><title>C</title><ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="60" cy="170" rx="30" ry="24"/><text text-anchor="middle" x="60" y="177" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">C</text></g>
+<g class="node"><title>D</title><ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="200" cy="170" rx="30" ry="24"/><text text-anchor="middle" x="200" y="177" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">D</text></g>
+<g class="node"><title>A</title><ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="400" cy="50" rx="30" ry="24"/><text text-anchor="middle" x="400" y="57" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">A</text></g>
+<g class="node"><title>B</title><ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="540" cy="50" rx="30" ry="24"/><text text-anchor="middle" x="540" y="57" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">B</text></g>
+<g class="node"><title>C</title><ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="400" cy="170" rx="30" ry="24"/><text text-anchor="middle" x="400" y="177" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">C</text></g>
+<text text-anchor="middle" x="130" y="222" font-family="Times,serif" font-size="20" fill="#dfe6e9">G</text>
+<text text-anchor="middle" x="470" y="222" font-family="Times,serif" font-size="20" fill="#dfe6e9">H ⊆ G</text>
+</g></svg>

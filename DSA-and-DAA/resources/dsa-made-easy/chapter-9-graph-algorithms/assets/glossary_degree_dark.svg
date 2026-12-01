@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520pt" height="265pt" viewBox="0.00 0.00 520.00 265.00">
+<g class="graph">
+<title>degree</title>
+<g class="edge"><title>A--C</title><path fill="none" stroke="#636e72" stroke-width="2" d="M97.0,70.5L209.10,114.05"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="207.70,117.65 219.30,118.05 210.50,110.45"/>
+</g>
+<g class="edge"><title>B--C</title><path fill="none" stroke="#636e72" stroke-width="2" d="M97.0,189.5L209.10,145.95"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="210.50,149.55 219.30,141.95 207.70,142.35"/>
+</g>
+<g class="edge"><title>C--D</title><path fill="none" stroke="#636e72" stroke-width="2" d="M277.0,119.5L389.10,75.95"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="390.50,79.55 399.30,71.95 387.70,72.35"/>
+</g>
+<g class="edge"><title>C--E</title><path fill="none" stroke="#636e72" stroke-width="2" d="M277.0,140.5L389.10,184.05"/>
+<polygon fill="#636e72" stroke="#636e72" stroke-width="2" points="387.70,187.65 399.30,188.05 390.50,180.45"/>
+</g>
+<g class="node"><title>A</title><ellipse fill="none" stroke="#636e72" stroke-width="2" cx="70" cy="60" rx="30" ry="24"/><text text-anchor="middle" x="70" y="67" font-family="Times,serif" font-size="22.00" fill="#636e72">A</text></g>
+<g class="node"><title>B</title><ellipse fill="none" stroke="#636e72" stroke-width="2" cx="70" cy="200" rx="30" ry="24"/><text text-anchor="middle" x="70" y="207" font-family="Times,serif" font-size="22.00" fill="#636e72">B</text></g>
+<g class="node"><title>C</title><ellipse fill="none" stroke="#0984e3" stroke-width="2" cx="250" cy="130" rx="30" ry="24"/><text text-anchor="middle" x="250" y="137" font-family="Times,serif" font-size="22.00" fill="#0984e3">C</text></g>
+<g class="node"><title>D</title><ellipse fill="none" stroke="#636e72" stroke-width="2" cx="430" cy="60" rx="30" ry="24"/><text text-anchor="middle" x="430" y="67" font-family="Times,serif" font-size="22.00" fill="#636e72">D</text></g>
+<g class="node"><title>E</title><ellipse fill="none" stroke="#636e72" stroke-width="2" cx="430" cy="200" rx="30" ry="24"/><text text-anchor="middle" x="430" y="207" font-family="Times,serif" font-size="22.00" fill="#636e72">E</text></g>
+<text text-anchor="middle" x="250" y="36" font-family="Times,serif" font-size="17" fill="#636e72">in-degree 2 · out-degree 2 · degree 4</text>
+<text text-anchor="middle" x="250" y="254" font-family="Times,serif" font-size="17" fill="#636e72">deg⁻(C) = 2     deg⁺(C) = 2</text>
+</g></svg>

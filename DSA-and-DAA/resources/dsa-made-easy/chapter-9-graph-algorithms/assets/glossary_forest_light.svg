@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640pt" height="235pt" viewBox="0.00 0.00 640.00 235.00">
+<g class="graph">
+<title>forest</title>
+<g class="edge"><title>A--B</title><path fill="none" stroke="#dfe6e9" stroke-width="2" d="M62.3,73.2L37.7,146.8"/>
+</g>
+<g class="edge"><title>A--C</title><path fill="none" stroke="#dfe6e9" stroke-width="2" d="M84.1,71.2L135.9,148.8"/>
+</g>
+<g class="edge"><title>D--E</title><path fill="none" stroke="#dfe6e9" stroke-width="2" d="M330.0,74.0L330.0,146.0"/>
+</g>
+<g class="edge"><title>D--F</title><path fill="none" stroke="#dfe6e9" stroke-width="2" d="M348.7,68.7L431.3,151.3"/>
+</g>
+<g class="node"><title>A</title><ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="70" cy="50" rx="30" ry="24"/><text text-anchor="middle" x="70" y="57" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">A</text></g>
+<g class="node"><title>B</title><ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="30" cy="170" rx="30" ry="24"/><text text-anchor="middle" x="30" y="177" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">B</text></g>
+<g class="node"><title>C</title><ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="150" cy="170" rx="30" ry="24"/><text text-anchor="middle" x="150" y="177" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">C</text></g>
+<g class="node"><title>D</title><ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="330" cy="50" rx="30" ry="24"/><text text-anchor="middle" x="330" y="57" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">D</text></g>
+<g class="node"><title>E</title><ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="330" cy="170" rx="30" ry="24"/><text text-anchor="middle" x="330" y="177" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">E</text></g>
+<g class="node"><title>F</title><ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="450" cy="170" rx="30" ry="24"/><text text-anchor="middle" x="450" y="177" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">F</text></g>
+<g class="node"><title>G</title><ellipse fill="none" stroke="#dfe6e9" stroke-width="2" cx="570" cy="50" rx="30" ry="24"/><text text-anchor="middle" x="570" y="57" font-family="Times,serif" font-size="22.00" fill="#dfe6e9">G</text></g>
+<text text-anchor="middle" x="110" y="222" font-family="Times,serif" font-size="17" fill="#dfe6e9">tree T₁</text>
+<text text-anchor="middle" x="390" y="222" font-family="Times,serif" font-size="17" fill="#dfe6e9">tree T₂</text>
+<text text-anchor="middle" x="570" y="120" font-family="Times,serif" font-size="17" fill="#dfe6e9">T₃</text>
+</g></svg>
